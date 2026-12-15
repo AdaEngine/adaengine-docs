@@ -1,3 +1,6 @@
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><sitemap><loc>https://docs.adaengine.org/branches/main/sitemap-1.xml</loc></sitemap>
 <sitemap><loc>https://docs.adaengine.org/branches/main/sitemap-2.xml</loc></sitemap>
-<sitemap><loc>https://docs.adaengine.org/branches/main/sitemap-3.xml</loc></sitemap></sitemapindex>
+<sitemap><loc>https://docs.adaengine.org/branches/main/sitemap-3.xml</loc></sitemap>
+<sitemap><loc>https://docs.adaengine.org/versions/v1.1.0/sitemap-1.xml</loc></sitemap>
+<sitemap><loc>https://docs.adaengine.org/versions/v1.1.0/sitemap-2.xml</loc></sitemap>
+<sitemap><loc>https://docs.adaengine.org/versions/v1.1.0/sitemap-3.xml</loc></sitemap></sitemapindex>

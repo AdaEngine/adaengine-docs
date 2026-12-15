@@ -6,8 +6,16 @@
       "sha": "05cb830efadaf9a9aca31d6e446531860162244a",
       "kind": "branch",
       "base": "/branches/main/"
+    },
+    {
+      "ref": "refs/tags/v1.1.0",
+      "name": "v1.1.0",
+      "sha": "f3a2b2cee36f2409960963e1f98c7e65bbb62aa0",
+      "kind": "release",
+      "base": "/versions/v1.1.0/",
+      "prerelease": false
     }
   ],
-  "latest": null,
-  "defaultBase": "/branches/main/"
+  "latest": "/versions/v1.1.0/",
+  "defaultBase": "/versions/v1.1.0/"
 }

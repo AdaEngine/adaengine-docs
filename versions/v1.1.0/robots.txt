@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://docs.adaengine.org/versions/v1.1.0/sitemap.xml

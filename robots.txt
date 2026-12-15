@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
 Sitemap: https://docs.adaengine.org/sitemap.xml

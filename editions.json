@@ -1,0 +1,13 @@
+{
+  "editions": [
+    {
+      "ref": "refs/heads/main",
+      "name": "main",
+      "sha": "05cb830efadaf9a9aca31d6e446531860162244a",
+      "kind": "branch",
+      "base": "/branches/main/"
+    }
+  ],
+  "latest": null,
+  "defaultBase": "/branches/main/"
+}

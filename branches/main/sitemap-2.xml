@@ -1,5 +1,76 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/uniformbuffer/init(from:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/uniformbuffer/name/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/uniformbuffer/resourceaccess/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/uniformbuffer/size/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/!=(_:_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/==(_:_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/asset-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/assetabsolutepath/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/assetmetainfo/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/assetname/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/assetpath/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/encodecontents(with:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/equatable-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/extensions()/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/getentrypoint(for:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/getsource(for:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/hash(into:)-268tl/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/hash(into:)-29to9/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/hashable-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/includesearchpath/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/includesearchpath/!=(_:_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/includesearchpath/equatable-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/includesearchpath/init(from:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/includesearchpath/local(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/includesearchpath/module(name:modulepath:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/includesearchpaths/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/init()/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/init(from:)-5d9tr/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/init(from:)-75bfa/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/init(source:lang:includesearchpaths:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/language/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/maximumencodedbytes/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/setsource(_:for:fileurl:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/stages/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/uniquehashable-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/uniquehashvalue/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstage/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstage/!=(_:_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstage/compute/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstage/encode(to:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstage/equatable-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstage/fragment/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstage/hash(into:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstage/hashvalue/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstage/init(from:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstage/init(rawvalue:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstage/max/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstage/rawrepresentable-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstage/tesselationcontrol/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstage/tesselationevaluation/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstage/vertex/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstageflags/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstageflags/!=(_:_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstageflags/compute/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstageflags/contains(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstageflags/encode(to:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstageflags/equatable-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstageflags/formintersection(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstageflags/formsymmetricdifference(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstageflags/formunion(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstageflags/fragment/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstageflags/init()/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstageflags/init(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstageflags/init(arrayliteral:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstageflags/init(from:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstageflags/init(rawvalue:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstageflags/insert(_:)-4r5f4/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstageflags/insert(_:)-8ttde/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstageflags/intersection(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstageflags/isdisjoint(with:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstageflags/isempty/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstageflags/isstrictsubset(of:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstageflags/isstrictsuperset(of:)/</loc></url>
@@ -4456,6 +4527,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adasprite/sprite/access-4wbdo/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adasprite/sprite/access-69ts4/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adasprite/sprite/anchor/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adasprite/sprite/canvasmaterial/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adasprite/sprite/component-implementations/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adasprite/sprite/componentdescriptor/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adasprite/sprite/componentsinfo/</loc></url>
@@ -4474,6 +4546,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adasprite/sprite/runtimecomponentconstructor/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adasprite/sprite/runtimeconstructiblecomponent-implementations/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adasprite/sprite/setanchor(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adasprite/sprite/setcanvasmaterial(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adasprite/sprite/setflipx(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adasprite/sprite/setflipy(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adasprite/sprite/setgraphmaterial(_:)/</loc></url>
@@ -4484,6 +4557,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adasprite/sprite/size/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adasprite/sprite/texture/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adasprite/sprite/tintcolor/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adasprite/sprite/validatematerials()/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adasprite/sprite/worldquerytarget-implementations/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adasprite/spriteanchor/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adasprite/spriteanchor/!=(_:_:)/</loc></url>
@@ -9926,78 +10000,4 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/safeareapadding(_:_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/scaledtofill()/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/scaledtofit()/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/scaleeffect(_:anchor:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/searchable(text:placement:prompt:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/searchbarstyle(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/shadereffect(_:placement:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/shadow(color:radius:x:y:shape:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/sheet(ispresented:content:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/sheet(item:content:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/startpoint/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/tablabelstyle(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/tabviewposition(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/tabviewstyle(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/task(priority:_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/texteditorautofocus(_:requestid:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/texteditorcolors(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/texteditoreditable(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/textfieldstyle(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/textrendered(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/theme(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/togglestyle(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/transaction(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/transformenvironment(_:transform:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/transformpreference(_:_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/transformtheme(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/view-implementations/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/zindex(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/liquidglasstabbarstyle/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/liquidglasstabbarstyle/backgroundcolor/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/liquidglasstabbarstyle/bordercolor/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/liquidglasstabbarstyle/bottompadding/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/liquidglasstabbarstyle/init(backgroundcolor:bordercolor:selectedcolor:unselectedcolor:symbols:symbolfont:labelfont:bottompadding:reservessidespaceforcontent:sidecontrolsclearance:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/liquidglasstabbarstyle/labelfont/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/liquidglasstabbarstyle/makebody(configuration:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/liquidglasstabbarstyle/reservessidespaceforcontent/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/liquidglasstabbarstyle/selectedcolor/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/liquidglasstabbarstyle/sidecontrolsclearance/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/liquidglasstabbarstyle/symbolfont/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/liquidglasstabbarstyle/symbols/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/liquidglasstabbarstyle/unselectedcolor/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/localviewcoordinatespace/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/localviewcoordinatespace/coordinatespace/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/localviewcoordinatespace/local/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/localviewcoordinatespace/named(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/localviewcoordinatespace/viewcoordinatespaceprotocol-implementations/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/longpressgesture/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/longpressgesture/body-swift.property/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/longpressgesture/body/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/longpressgesture/exclusively(before:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/longpressgesture/gesture-implementations/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/longpressgesture/init(minimumduration:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/longpressgesture/map(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/longpressgesture/minimumduration/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/longpressgesture/oncancelled(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/longpressgesture/onchanged(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/longpressgesture/onended(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/longpressgesture/sequenced(before:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/longpressgesture/simultaneously(with:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/longpressgesture/updating(_:body:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/longpressgesture/value/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/math/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/math/transform3d/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/math/transform3d/createuiprojection(width:height:scalefactor:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/menuitem/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/menuitem/action/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/menuitem/hassubmenu/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/menuitem/id/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/menuitem/identifiable-implementations/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/menuitem/image/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/menuitem/init(title:image:action:keyequivalent:keyequivalentmodifiermask:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/menuitem/isenabled/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/menuitem/isseparator/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/menuitem/keyequivalent/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/menuitem/keyequivalentmodifiermask/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/menuitem/menu/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/menuitem/parent/</loc></url>
 </urlset>

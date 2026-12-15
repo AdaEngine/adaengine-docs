@@ -1,5 +1,79 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/scaleeffect(_:anchor:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/searchable(text:placement:prompt:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/searchbarstyle(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/shadereffect(_:placement:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/shadow(color:radius:x:y:shape:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/sheet(ispresented:content:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/sheet(item:content:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/startpoint/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/tablabelstyle(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/tabviewposition(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/tabviewstyle(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/task(priority:_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/texteditorautofocus(_:requestid:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/texteditorcolors(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/texteditoreditable(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/textfieldstyle(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/textrendered(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/theme(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/togglestyle(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/transaction(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/transformenvironment(_:transform:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/transformpreference(_:_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/transformtheme(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/view-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/zindex(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/liquidglasstabbarstyle/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/liquidglasstabbarstyle/backgroundcolor/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/liquidglasstabbarstyle/bordercolor/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/liquidglasstabbarstyle/bottompadding/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/liquidglasstabbarstyle/init(backgroundcolor:bordercolor:selectedcolor:unselectedcolor:symbols:symbolfont:labelfont:bottompadding:reservessidespaceforcontent:sidecontrolsclearance:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/liquidglasstabbarstyle/labelfont/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/liquidglasstabbarstyle/makebody(configuration:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/liquidglasstabbarstyle/reservessidespaceforcontent/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/liquidglasstabbarstyle/selectedcolor/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/liquidglasstabbarstyle/sidecontrolsclearance/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/liquidglasstabbarstyle/symbolfont/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/liquidglasstabbarstyle/symbols/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/liquidglasstabbarstyle/unselectedcolor/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/localviewcoordinatespace/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/localviewcoordinatespace/coordinatespace/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/localviewcoordinatespace/local/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/localviewcoordinatespace/named(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/localviewcoordinatespace/viewcoordinatespaceprotocol-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/longpressgesture/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/longpressgesture/body-swift.property/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/longpressgesture/body/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/longpressgesture/exclusively(before:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/longpressgesture/gesture-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/longpressgesture/init(minimumduration:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/longpressgesture/map(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/longpressgesture/minimumduration/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/longpressgesture/oncancelled(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/longpressgesture/onchanged(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/longpressgesture/onended(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/longpressgesture/sequenced(before:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/longpressgesture/simultaneously(with:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/longpressgesture/updating(_:body:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/longpressgesture/value/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/math/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/math/transform3d/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/math/transform3d/createuiprojection(width:height:scalefactor:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/menuitem/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/menuitem/action/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/menuitem/hassubmenu/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/menuitem/id/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/menuitem/identifiable-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/menuitem/image/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/menuitem/init(title:image:action:keyequivalent:keyequivalentmodifiermask:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/menuitem/isenabled/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/menuitem/isseparator/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/menuitem/keyequivalent/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/menuitem/keyequivalentmodifiermask/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/menuitem/menu/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/menuitem/parent/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/menuitem/removesubmenu()/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/menuitem/separator/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/menuitem/setsebmenu(_:)/</loc></url>
@@ -1682,7 +1756,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/slider/hotreloading(fileid:function:line:column:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/slider/id(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/slider/ignoressafearea(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/slider/init(value:in:step:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/slider/init(value:in:step:onpreview:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/slider/keyboardshortcut(_:modifiers:action:)-5fzcr/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/slider/keyboardshortcut(_:modifiers:action:)-9olxj/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/slider/keyboardshortcuts(_:)/</loc></url>
@@ -3749,6 +3823,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/texteditorsourceinteraction/oncaretchange/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/texteditorsourceinteraction/oncaretviewportrectchange/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/texteditorsourceinteraction/onchatselection/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/texteditorsourceinteraction/oneditorfocus/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/texteditorsourceinteraction/onedittext/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/texteditorsourceinteraction/ongutterclick/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/texteditorsourceinteraction/onhover/</loc></url>

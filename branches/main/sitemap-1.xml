@@ -3588,6 +3588,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/audioplayback/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/building/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/cameralook/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/cameraposteffects/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/characterlocomotion3d/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/contextmenuplugin/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/contextmenuplugin/destroy(for:)/</loc></url>
@@ -3678,6 +3679,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/fpscounter/tick()/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/fullbodyik/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/gamediagnosticsoverlay/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/godotcanvasshaders/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/hardwarepathtracing/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/howtobuildengine/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/imagedecoders/</loc></url>
@@ -3990,6 +3992,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/studioperformancepanel/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/studioproceduralrigging/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/studiosceneloading/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/studioshadereditor/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/studioshadergraph/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/studiosourcecontrol/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/studiospine2d/</loc></url>
@@ -7293,6 +7296,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adarender/camera/ndctoworld(cameraglobaltransform:ndc:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/camera/pixelperfect/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/camera/pixelperfectpresentation/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/camera/posteffect/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/camera/projection/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/camera/projectionviewportsize/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/camera/rasterizationratemap/</loc></url>
@@ -7313,6 +7317,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adarender/camera/setfieldofviewdegrees(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/camera/setlogicalviewport(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/camera/setpixelperfect(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/camera/setposteffect(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/camera/setprojection(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/camera/setrasterizationratemap(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/camera/setrenderorder(_:)/</loc></url>
@@ -7321,6 +7326,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adarender/camera/settemporalupscalingenabled(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/camera/setviewmatrix(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/camera/setviewport(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/camera/setwindowviewport(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/camera/targetwindowid(from:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/camera/temporalupscaling/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/camera/temporalupscalingenabled/</loc></url>
@@ -7328,6 +7334,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adarender/camera/viewport/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/camera/viewporttoworld(cameraglobaltransform:point:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/camera/viewporttoworld2d(cameraglobaltransform:viewportposition:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/camera/windowviewport/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/camera/worldquerytarget-implementations/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/camera/worldtondc(cameraglobaltransform:worldposition:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/camera/worldtoviewport(cameraglobaltransform:worldposition:)/</loc></url>
@@ -7366,6 +7373,17 @@
   <url><loc>https://docs.adaengine.org/branches/main/adarender/cameraclearflags/symmetricdifference(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/cameraclearflags/union(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/cameraclearflags/update(with:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/cameraeffectartifact/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/cameraeffectartifact/fragment/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/cameraeffectartifact/init(from:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/cameraeffectartifact/program/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/cameraeffecterror/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/cameraeffecterror/!=(_:_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/cameraeffecterror/equatable-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/cameraeffecterror/error-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/cameraeffecterror/localizeddescription/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/cameraeffecterror/unavailabletarget/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/cameraeffecterror/unsupportedcamera/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/cameraplugin/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/cameraplugin/destroy(for:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/cameraplugin/finish(for:)/</loc></url>
@@ -7374,6 +7392,12 @@
   <url><loc>https://docs.adaengine.org/branches/main/adarender/cameraplugin/plugin-implementations/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/cameraplugin/pluginidentifier/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/cameraplugin/setup(in:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/cameraposteffect/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/cameraposteffect/artifact/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/cameraposteffect/init(artifact:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/cameraposteffect/init(data:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/cameraposteffect/setvalue(_:for:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/cameraposteffect/value(for:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/cameraprojection/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/cameraprojection/far/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/cameraprojection/makeclipview()/</loc></url>
@@ -7406,7 +7430,45 @@
   <url><loc>https://docs.adaengine.org/branches/main/adarender/camerasystem/systemdependencies/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/camerasystem/systemidentifier/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/camerasystem/update(context:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/canvasartifact/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/canvasartifact/init(from:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/canvasartifact/program/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/canvaserror/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/canvaserror/!=(_:_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/canvaserror/conflictingmaterials/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/canvaserror/equatable-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/canvaserror/error-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/canvaserror/invalidartifact/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/canvaserror/invalidparameter(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/canvaserror/localizeddescription/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/canvaserror/unsupportedlayout/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/canvasmaterial/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/canvasmaterialasset/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/canvasmaterialasset/artifact/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/canvasmaterialasset/asset-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/canvasmaterialasset/assetabsolutepath/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/canvasmaterialasset/assetmetainfo/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/canvasmaterialasset/assetname/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/canvasmaterialasset/assetpath/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/canvasmaterialasset/encodecontents(with:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/canvasmaterialasset/extensions()/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/canvasmaterialasset/init(from:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/canvasmaterialasset/maximumencodedbytes/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/canvasprogram/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/canvasprogram/file/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/canvasprogram/init(from:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/canvasprogram/source/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/canvasprogram/uniform/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/canvasprogram/uniform/bounds/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/canvasprogram/uniform/hint/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/canvasprogram/uniform/init(from:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/canvasprogram/uniform/kind/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/canvasprogram/uniform/labels/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/canvasprogram/uniform/name/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/canvasprogram/uniform/values/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/canvasprogram/uniforms/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/canvasprogram/usestime/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/canvasprogram/version/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/colorcanvasmaterial/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/colorcanvasmaterial/color/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/colorcanvasmaterial/configurepipeline(keys:vertex:fragment:vertexdescriptor:)/</loc></url>
@@ -7881,6 +7943,15 @@
   <url><loc>https://docs.adaengine.org/branches/main/adarender/imagepngencodingerror/localizederror-implementations/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/imagepngencodingerror/recoverysuggestion/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/imagepngencodingerror/unsupportedformat(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/importedcanvasmaterial/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/importedcanvasmaterial/artifact/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/importedcanvasmaterial/compilationerror/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/importedcanvasmaterial/encode(to:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/importedcanvasmaterial/init(artifact:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/importedcanvasmaterial/init(data:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/importedcanvasmaterial/init(from:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/importedcanvasmaterial/setvalue(_:for:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/importedcanvasmaterial/value(for:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/importedtexturedata/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/importedtexturedata/descriptor/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/importedtexturedata/faces/</loc></url>
@@ -9929,75 +10000,4 @@
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/shaderbuffermember/init(from:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/uniformbuffer/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/uniformbuffer/binding/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/uniformbuffer/init(from:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/uniformbuffer/name/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/uniformbuffer/resourceaccess/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/uniformbuffer/size/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/!=(_:_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/==(_:_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/asset-implementations/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/assetabsolutepath/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/assetmetainfo/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/assetname/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/assetpath/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/encodecontents(with:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/equatable-implementations/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/extensions()/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/getentrypoint(for:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/getsource(for:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/hash(into:)-268tl/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/hash(into:)-29to9/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/hashable-implementations/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/includesearchpath/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/includesearchpath/!=(_:_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/includesearchpath/equatable-implementations/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/includesearchpath/init(from:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/includesearchpath/local(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/includesearchpath/module(name:modulepath:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/includesearchpaths/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/init()/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/init(from:)-5d9tr/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/init(from:)-75bfa/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/init(source:lang:includesearchpaths:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/language/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/maximumencodedbytes/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/setsource(_:for:fileurl:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/stages/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/uniquehashable-implementations/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadersource/uniquehashvalue/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstage/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstage/!=(_:_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstage/compute/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstage/encode(to:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstage/equatable-implementations/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstage/fragment/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstage/hash(into:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstage/hashvalue/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstage/init(from:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstage/init(rawvalue:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstage/max/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstage/rawrepresentable-implementations/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstage/tesselationcontrol/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstage/tesselationevaluation/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstage/vertex/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstageflags/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstageflags/!=(_:_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstageflags/compute/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstageflags/contains(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstageflags/encode(to:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstageflags/equatable-implementations/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstageflags/formintersection(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstageflags/formsymmetricdifference(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstageflags/formunion(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstageflags/fragment/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstageflags/init()/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstageflags/init(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstageflags/init(arrayliteral:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstageflags/init(from:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstageflags/init(rawvalue:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstageflags/insert(_:)-4r5f4/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstageflags/insert(_:)-8ttde/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstageflags/intersection(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderstageflags/isdisjoint(with:)/</loc></url>
 </urlset>

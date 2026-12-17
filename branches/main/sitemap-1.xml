@@ -93,11 +93,15 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaapp/appworlds/insertresource(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaapp/appworlds/isupdatepipelined/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaapp/appworlds/main/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaapp/appworlds/onplaytestsimulationmeasured/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaapp/appworlds/profilingtargetid/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaapp/appworlds/removesubworld(by:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaapp/appworlds/removesystem(_:on:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaapp/appworlds/requestplaytestsimulationstep()/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaapp/appworlds/resetplaytestsimulation()/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaapp/appworlds/runtimelogsource/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaapp/appworlds/setexctractor(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaapp/appworlds/setplaytestsimulation(paused:speed:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaapp/appworlds/setrunner(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaapp/appworlds/spawn(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaapp/appworlds/spawn(_:bundle:)/</loc></url>
@@ -3439,7 +3443,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/adaptivesceneview/hotreloading(fileid:function:line:column:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/adaptivesceneview/id(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/adaptivesceneview/ignoressafearea(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaengine/adaptivesceneview/init(layout:fitsavailablespace:framecapturelabel:usescenecameras:make:updatecontent:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/adaptivesceneview/init(layout:fitsavailablespace:framecapturelabel:usescenecameras:isinteractive:make:updatecontent:onframerendered:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/adaptivesceneview/keyboardshortcut(_:modifiers:action:)-2aml2/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/adaptivesceneview/keyboardshortcut(_:modifiers:action:)-78ntv/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/adaptivesceneview/keyboardshortcuts(_:)/</loc></url>
@@ -3990,6 +3994,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/studionumberinput/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/studionumericfields/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/studioperformancepanel/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/studioplaytesting/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/studioproceduralrigging/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/studiosceneloading/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/studioshadereditor/</loc></url>
@@ -9995,9 +10000,4 @@
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/shaderbuffer/name/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/shaderbuffer/resourceaccess/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/shaderbuffer/shaderstage/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/shaderbuffer/size/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/shaderbuffermember/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/shaderbuffermember/init(from:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/uniformbuffer/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/uniformbuffer/binding/</loc></url>
 </urlset>

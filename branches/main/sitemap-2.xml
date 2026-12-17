@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/shaderbuffer/size/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/shaderbuffermember/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/shaderbuffermember/init(from:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/uniformbuffer/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/uniformbuffer/binding/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/uniformbuffer/init(from:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/uniformbuffer/name/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/uniformbuffer/resourceaccess/</loc></url>
@@ -7651,7 +7656,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/contextmenubutton/view-implementations/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/contextmenubutton/zindex(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/contextmenucommand/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/contextmenucommand/init(title:isheading:font:highlightedtext:action:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/contextmenucommand/init(title:isheading:font:highlightedtext:isselected:submenu:action:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/contextmenuoption/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/contextmenuoption/accentcolor(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/contextmenuoption/accessibilityidentifier(_:)/</loc></url>
@@ -8637,6 +8642,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/foundation/nsnotification/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/foundation/nsnotification/name/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/foundation/nsnotification/name/adaenginewindowdiddeminiaturize/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/foundation/nsnotification/name/adaenginewindowdidexitfullscreen/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/foundation/nsnotification/name/adaenginewindowdidminiaturize/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/freelayout/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/freelayout/accentcolor(_:)/</loc></url>
@@ -9994,10 +10000,4 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/padding(_:_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/preference(key:value:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/preferredcolorscheme(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/relativeposition(x:y:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/rotationeffect(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/safeareapadding(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/safeareapadding(_:_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/scaledtofill()/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/scaledtofit()/</loc></url>
 </urlset>

@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/relativeposition(x:y:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/rotationeffect(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/safeareapadding(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/safeareapadding(_:_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/scaledtofill()/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/scaledtofit()/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/scaleeffect(_:anchor:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/searchable(text:placement:prompt:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/searchbarstyle(_:)/</loc></url>
@@ -5551,6 +5557,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/uiwindowmanager/activewindow/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/uiwindowmanager/closewindow(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/uiwindowmanager/createwindow(for:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/uiwindowmanager/currentwindowmode(for:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/uiwindowmanager/getcursorshape()/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/uiwindowmanager/getmousemode()/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/uiwindowmanager/getscreen(for:)/</loc></url>

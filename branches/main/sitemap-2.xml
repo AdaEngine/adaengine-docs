@@ -3727,6 +3727,13 @@
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptplugin/setup(in:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptplugin/tests/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptplugin/validate(sources:name:startupsystemidentifier:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptpreviewsnapshot/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptpreviewsnapshot/decodesource(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptpreviewsnapshot/init(source:scriptables:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptpreviewsnapshot/makeview(project:sources:interactive:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptpreviewsnapshot/restoredcontext(from:context:sources:previoussources:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptpreviewsnapshot/source/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptpreviewsnapshot/values/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsoundgenerator/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsoundgenerator/generate(source:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsource/</loc></url>
@@ -3828,6 +3835,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptuisource/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptuisource/identifier(in:requested:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptuisource/sources(at:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptview()/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptview/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptview/accentcolor(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptview/accessibilityidentifier(_:)/</loc></url>
@@ -3874,6 +3882,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptview/ignoressafearea(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptview/init(_:catalog:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptview/init(sources:identifier:catalog:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptview/init(sources:identifier:registry:inputs:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptview/keyboardshortcut(_:modifiers:action:)-204s6/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptview/keyboardshortcut(_:modifiers:action:)-34srv/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptview/keyboardshortcuts(_:)/</loc></url>
@@ -4009,6 +4018,26 @@
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/math/vector3/adascriptvalue/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/math/vector3/init(adascriptvalue:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/nativeaot/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/nativegameui/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/nativeviewfactory/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/nativeviewfactory/acceptscontent/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/nativeviewfactory/content/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/nativeviewfactory/init(_:parameters:acceptscontent:make:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/nativeviewfactory/init(_:parameters:slots:construct:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/nativeviewfactory/name/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/nativeviewfactory/parameter/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/nativeviewfactory/parameter/fallback/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/nativeviewfactory/parameter/init(_:_:default:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/nativeviewfactory/parameter/label/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/nativeviewfactory/parameter/type/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/nativeviewfactory/parameters/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/nativeviewfactory/slot/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/nativeviewfactory/slot/init(_:parameters:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/nativeviewfactory/slot/label/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/nativeviewfactory/slot/parameters/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/nativeviewfactory/slots/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/nativeviewregistry/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/nativeviewregistry/init(catalog:exports:resources:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/noise2dadascript/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/noise2dadascript/descriptor/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/scriptnoise2d/</loc></url>
@@ -9971,33 +10000,4 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/navigationsplitviewcolumnwidth(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/navigationsplitviewcolumnwidth(min:ideal:max:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/navigationsplitviewseparators(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/navigationsplitviewseparators(_:color:allowsdragging:hitoutset:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/navigationsplitviewstyle(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/navigationtitle(_:)-6r9p6/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/navigationtitle(_:)-9139m/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/navigationtitlefont(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/navigationtitleposition(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/offset(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/offset(x:y:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/onappear(perform:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/onchange(of:perform:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/ondisappear(perform:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/onevent(_:perform:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/onfocusedkeyevent(onfocuschanged:_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/onhover(perform:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/oninputevent(_:perform:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/onmiddleclick(perform:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/onpointernavigation(scroll:pinch:secondarydrag:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/onpreferencechange(_:perform:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/onprimaryinteraction(perform:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/ontap(count:perform:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/ontapgesture(count:perform:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/ontexteditorpaste(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/opacity(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/overlay(anchor:content:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/padding(_:)-2iqng/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/padding(_:)-5h0yi/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/padding(_:_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/preference(key:value:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/preferredcolorscheme(_:)/</loc></url>
 </urlset>

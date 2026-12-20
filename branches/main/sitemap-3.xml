@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/navigationsplitviewseparators(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/navigationsplitviewseparators(_:color:allowsdragging:hitoutset:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/navigationsplitviewstyle(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/navigationtitle(_:)-6r9p6/</loc></url>
@@ -112,6 +113,8 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/menuitem/removesubmenu()/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/menuitem/separator/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/menuitem/setsebmenu(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/menuitem/shortcutlabel(for:modifiers:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/menuitem/shortcutlabel/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/menuitem/submenu/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/menuitem/symbol-swift.property/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/menuitem/symbol-swift.struct/</loc></url>
@@ -144,7 +147,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/modifiedcontent/buttonstyle(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/modifiedcontent/concat(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/modifiedcontent/content/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/modifiedcontent/contextmenu(opensonprimaryaction:keyboardselection:onpresent:ondismiss:menuitems:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/modifiedcontent/contextmenu(opensonprimaryaction:keyboardselection:workbenchstyle:onpresent:ondismiss:menuitems:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/modifiedcontent/coordinatespace(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/modifiedcontent/cursorshape(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/modifiedcontent/debugoverlay(_:)/</loc></url>
@@ -310,7 +313,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/navigationlink/body-swift.typealias/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/navigationlink/border(_:linewidth:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/navigationlink/buttonstyle(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/navigationlink/contextmenu(opensonprimaryaction:keyboardselection:onpresent:ondismiss:menuitems:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/navigationlink/contextmenu(opensonprimaryaction:keyboardselection:workbenchstyle:onpresent:ondismiss:menuitems:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/navigationlink/coordinatespace(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/navigationlink/cursorshape(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/navigationlink/debugoverlay(_:)/</loc></url>
@@ -453,7 +456,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/navigationsplitview/body-swift.typealias/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/navigationsplitview/border(_:linewidth:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/navigationsplitview/buttonstyle(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/navigationsplitview/contextmenu(opensonprimaryaction:keyboardselection:onpresent:ondismiss:menuitems:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/navigationsplitview/contextmenu(opensonprimaryaction:keyboardselection:workbenchstyle:onpresent:ondismiss:menuitems:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/navigationsplitview/coordinatespace(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/navigationsplitview/cursorshape(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/navigationsplitview/debugoverlay(_:)/</loc></url>
@@ -632,7 +635,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/navigationstack/body-swift.typealias/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/navigationstack/border(_:linewidth:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/navigationstack/buttonstyle(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/navigationstack/contextmenu(opensonprimaryaction:keyboardselection:onpresent:ondismiss:menuitems:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/navigationstack/contextmenu(opensonprimaryaction:keyboardselection:workbenchstyle:onpresent:ondismiss:menuitems:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/navigationstack/coordinatespace(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/navigationstack/cursorshape(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/navigationstack/debugoverlay(_:)/</loc></url>
@@ -845,7 +848,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/rectangle/body/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/rectangle/border(_:linewidth:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/rectangle/buttonstyle(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/rectangle/contextmenu(opensonprimaryaction:keyboardselection:onpresent:ondismiss:menuitems:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/rectangle/contextmenu(opensonprimaryaction:keyboardselection:workbenchstyle:onpresent:ondismiss:menuitems:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/rectangle/coordinatespace(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/rectangle/cursorshape(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/rectangle/debugoverlay(_:)/</loc></url>
@@ -989,7 +992,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/roundedrectangle/body/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/roundedrectangle/border(_:linewidth:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/roundedrectangle/buttonstyle(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/roundedrectangle/contextmenu(opensonprimaryaction:keyboardselection:onpresent:ondismiss:menuitems:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/roundedrectangle/contextmenu(opensonprimaryaction:keyboardselection:workbenchstyle:onpresent:ondismiss:menuitems:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/roundedrectangle/coordinatespace(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/roundedrectangle/cornerradius/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/roundedrectangle/cursorshape(_:)/</loc></url>
@@ -1147,7 +1150,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/scrollview/body-swift.typealias/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/scrollview/border(_:linewidth:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/scrollview/buttonstyle(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/scrollview/contextmenu(opensonprimaryaction:keyboardselection:onpresent:ondismiss:menuitems:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/scrollview/contextmenu(opensonprimaryaction:keyboardselection:workbenchstyle:onpresent:ondismiss:menuitems:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/scrollview/coordinatespace(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/scrollview/cursorshape(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/scrollview/debugoverlay(_:)/</loc></url>
@@ -1284,7 +1287,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/scrollviewreader/body/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/scrollviewreader/border(_:linewidth:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/scrollviewreader/buttonstyle(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/scrollviewreader/contextmenu(opensonprimaryaction:keyboardselection:onpresent:ondismiss:menuitems:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/scrollviewreader/contextmenu(opensonprimaryaction:keyboardselection:workbenchstyle:onpresent:ondismiss:menuitems:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/scrollviewreader/coordinatespace(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/scrollviewreader/cursorshape(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/scrollviewreader/debugoverlay(_:)/</loc></url>
@@ -1418,7 +1421,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/searchbar/body/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/searchbar/border(_:linewidth:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/searchbar/buttonstyle(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/searchbar/contextmenu(opensonprimaryaction:keyboardselection:onpresent:ondismiss:menuitems:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/searchbar/contextmenu(opensonprimaryaction:keyboardselection:workbenchstyle:onpresent:ondismiss:menuitems:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/searchbar/coordinatespace(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/searchbar/cursorshape(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/searchbar/debugoverlay(_:)/</loc></url>
@@ -1569,7 +1572,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/searchbarstyleconfiguration/label-swift.struct/body-swift.typealias/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/searchbarstyleconfiguration/label-swift.struct/border(_:linewidth:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/searchbarstyleconfiguration/label-swift.struct/buttonstyle(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/searchbarstyleconfiguration/label-swift.struct/contextmenu(opensonprimaryaction:keyboardselection:onpresent:ondismiss:menuitems:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/searchbarstyleconfiguration/label-swift.struct/contextmenu(opensonprimaryaction:keyboardselection:workbenchstyle:onpresent:ondismiss:menuitems:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/searchbarstyleconfiguration/label-swift.struct/coordinatespace(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/searchbarstyleconfiguration/label-swift.struct/cursorshape(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/searchbarstyleconfiguration/label-swift.struct/debugoverlay(_:)/</loc></url>
@@ -1766,7 +1769,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/slider/body/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/slider/border(_:linewidth:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/slider/buttonstyle(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/slider/contextmenu(opensonprimaryaction:keyboardselection:onpresent:ondismiss:menuitems:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/slider/contextmenu(opensonprimaryaction:keyboardselection:workbenchstyle:onpresent:ondismiss:menuitems:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/slider/coordinatespace(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/slider/cursorshape(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/slider/debugoverlay(_:)/</loc></url>
@@ -1901,7 +1904,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/spacer/body-swift.typealias/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/spacer/border(_:linewidth:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/spacer/buttonstyle(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/spacer/contextmenu(opensonprimaryaction:keyboardselection:onpresent:ondismiss:menuitems:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/spacer/contextmenu(opensonprimaryaction:keyboardselection:workbenchstyle:onpresent:ondismiss:menuitems:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/spacer/coordinatespace(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/spacer/cursorshape(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/spacer/debugoverlay(_:)/</loc></url>
@@ -2051,7 +2054,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/subview/body/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/subview/border(_:linewidth:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/subview/buttonstyle(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/subview/contextmenu(opensonprimaryaction:keyboardselection:onpresent:ondismiss:menuitems:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/subview/contextmenu(opensonprimaryaction:keyboardselection:workbenchstyle:onpresent:ondismiss:menuitems:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/subview/coordinatespace(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/subview/cursorshape(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/subview/debugoverlay(_:)/</loc></url>
@@ -2265,7 +2268,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/swift/never/body-swift.typealias/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/swift/never/border(_:linewidth:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/swift/never/buttonstyle(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/swift/never/contextmenu(opensonprimaryaction:keyboardselection:onpresent:ondismiss:menuitems:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/swift/never/contextmenu(opensonprimaryaction:keyboardselection:workbenchstyle:onpresent:ondismiss:menuitems:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/swift/never/coordinatespace(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/swift/never/cursorshape(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/swift/never/debugoverlay(_:)/</loc></url>
@@ -2408,7 +2411,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/swift/optional/body/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/swift/optional/border(_:linewidth:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/swift/optional/buttonstyle(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/swift/optional/contextmenu(opensonprimaryaction:keyboardselection:onpresent:ondismiss:menuitems:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/swift/optional/contextmenu(opensonprimaryaction:keyboardselection:workbenchstyle:onpresent:ondismiss:menuitems:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/swift/optional/coordinatespace(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/swift/optional/cursorshape(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/swift/optional/debugoverlay(_:)/</loc></url>
@@ -2542,7 +2545,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/swiftuiviewrepresentable/body-swift.typealias/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/swiftuiviewrepresentable/border(_:linewidth:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/swiftuiviewrepresentable/buttonstyle(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/swiftuiviewrepresentable/contextmenu(opensonprimaryaction:keyboardselection:onpresent:ondismiss:menuitems:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/swiftuiviewrepresentable/contextmenu(opensonprimaryaction:keyboardselection:workbenchstyle:onpresent:ondismiss:menuitems:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/swiftuiviewrepresentable/coordinatespace(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/swiftuiviewrepresentable/cursorshape(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/swiftuiviewrepresentable/debugoverlay(_:)/</loc></url>
@@ -2709,7 +2712,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tab/body-swift.typealias/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tab/border(_:linewidth:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tab/buttonstyle(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/tab/contextmenu(opensonprimaryaction:keyboardselection:onpresent:ondismiss:menuitems:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/tab/contextmenu(opensonprimaryaction:keyboardselection:workbenchstyle:onpresent:ondismiss:menuitems:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tab/coordinatespace(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tab/cursorshape(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tab/debugoverlay(_:)/</loc></url>
@@ -2845,7 +2848,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tabcontainer/body-swift.typealias/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tabcontainer/border(_:linewidth:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tabcontainer/buttonstyle(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/tabcontainer/contextmenu(opensonprimaryaction:keyboardselection:onpresent:ondismiss:menuitems:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/tabcontainer/contextmenu(opensonprimaryaction:keyboardselection:workbenchstyle:onpresent:ondismiss:menuitems:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tabcontainer/coordinatespace(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tabcontainer/cursorshape(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tabcontainer/debugoverlay(_:)/</loc></url>
@@ -2991,7 +2994,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tabsection/body-swift.typealias/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tabsection/border(_:linewidth:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tabsection/buttonstyle(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/tabsection/contextmenu(opensonprimaryaction:keyboardselection:onpresent:ondismiss:menuitems:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/tabsection/contextmenu(opensonprimaryaction:keyboardselection:workbenchstyle:onpresent:ondismiss:menuitems:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tabsection/coordinatespace(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tabsection/cursorshape(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tabsection/debugoverlay(_:)/</loc></url>
@@ -3126,7 +3129,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tabview/body-swift.typealias/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tabview/border(_:linewidth:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tabview/buttonstyle(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/tabview/contextmenu(opensonprimaryaction:keyboardselection:onpresent:ondismiss:menuitems:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/tabview/contextmenu(opensonprimaryaction:keyboardselection:workbenchstyle:onpresent:ondismiss:menuitems:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tabview/coordinatespace(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tabview/cursorshape(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tabview/debugoverlay(_:)/</loc></url>
@@ -3275,7 +3278,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tabviewstyleconfiguration/content-swift.struct/body-swift.typealias/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tabviewstyleconfiguration/content-swift.struct/border(_:linewidth:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tabviewstyleconfiguration/content-swift.struct/buttonstyle(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/tabviewstyleconfiguration/content-swift.struct/contextmenu(opensonprimaryaction:keyboardselection:onpresent:ondismiss:menuitems:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/tabviewstyleconfiguration/content-swift.struct/contextmenu(opensonprimaryaction:keyboardselection:workbenchstyle:onpresent:ondismiss:menuitems:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tabviewstyleconfiguration/content-swift.struct/coordinatespace(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tabviewstyleconfiguration/content-swift.struct/cursorshape(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tabviewstyleconfiguration/content-swift.struct/debugoverlay(_:)/</loc></url>
@@ -3434,7 +3437,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/text/body-swift.typealias/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/text/border(_:linewidth:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/text/buttonstyle(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/text/contextmenu(opensonprimaryaction:keyboardselection:onpresent:ondismiss:menuitems:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/text/contextmenu(opensonprimaryaction:keyboardselection:workbenchstyle:onpresent:ondismiss:menuitems:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/text/coordinatespace(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/text/cursorshape(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/text/debugoverlay(_:)/</loc></url>
@@ -3661,7 +3664,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/texteditor/body/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/texteditor/border(_:linewidth:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/texteditor/buttonstyle(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/texteditor/contextmenu(opensonprimaryaction:keyboardselection:onpresent:ondismiss:menuitems:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/texteditor/contextmenu(opensonprimaryaction:keyboardselection:workbenchstyle:onpresent:ondismiss:menuitems:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/texteditor/coordinatespace(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/texteditor/cursorshape(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/texteditor/debugoverlay(_:)/</loc></url>
@@ -3913,7 +3916,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/textfield/body-swift.typealias/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/textfield/border(_:linewidth:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/textfield/buttonstyle(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/textfield/contextmenu(opensonprimaryaction:keyboardselection:onpresent:ondismiss:menuitems:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/textfield/contextmenu(opensonprimaryaction:keyboardselection:workbenchstyle:onpresent:ondismiss:menuitems:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/textfield/coordinatespace(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/textfield/cursorshape(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/textfield/debugoverlay(_:)/</loc></url>
@@ -4176,7 +4179,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/timelineview/border(_:linewidth:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/timelineview/buttonstyle(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/timelineview/context/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/timelineview/contextmenu(opensonprimaryaction:keyboardselection:onpresent:ondismiss:menuitems:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/timelineview/contextmenu(opensonprimaryaction:keyboardselection:workbenchstyle:onpresent:ondismiss:menuitems:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/timelineview/coordinatespace(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/timelineview/cursorshape(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/timelineview/debugoverlay(_:)/</loc></url>
@@ -4315,7 +4318,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/toggle/body/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/toggle/border(_:linewidth:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/toggle/buttonstyle(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/toggle/contextmenu(opensonprimaryaction:keyboardselection:onpresent:ondismiss:menuitems:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/toggle/contextmenu(opensonprimaryaction:keyboardselection:workbenchstyle:onpresent:ondismiss:menuitems:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/toggle/coordinatespace(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/toggle/cursorshape(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/toggle/debugoverlay(_:)/</loc></url>
@@ -4967,6 +4970,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/uimenu/setmenuowner(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/uimenu/showsdisableditems/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/uimenu/title/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/uimenu/usesworkbenchstyle/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/uimenubuilder/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/uimenubuilder/insert(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/uimenubuilder/remove(_:)/</loc></url>
@@ -5145,7 +5149,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/uisceneview/body/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/uisceneview/border(_:linewidth:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/uisceneview/buttonstyle(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/uisceneview/contextmenu(opensonprimaryaction:keyboardselection:onpresent:ondismiss:menuitems:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/uisceneview/contextmenu(opensonprimaryaction:keyboardselection:workbenchstyle:onpresent:ondismiss:menuitems:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/uisceneview/coordinatespace(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/uisceneview/cursorshape(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/uisceneview/debugoverlay(_:)/</loc></url>
@@ -5711,7 +5715,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/view/body-swift.associatedtype/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/view/border(_:linewidth:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/view/buttonstyle(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/view/contextmenu(opensonprimaryaction:keyboardselection:onpresent:ondismiss:menuitems:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/view/contextmenu(opensonprimaryaction:keyboardselection:workbenchstyle:onpresent:ondismiss:menuitems:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/view/coordinatespace(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/view/cursorshape(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/view/debugoverlay(_:)/</loc></url>
@@ -5907,7 +5911,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/viewtuple/body-swift.typealias/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/viewtuple/border(_:linewidth:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/viewtuple/buttonstyle(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/viewtuple/contextmenu(opensonprimaryaction:keyboardselection:onpresent:ondismiss:menuitems:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/viewtuple/contextmenu(opensonprimaryaction:keyboardselection:workbenchstyle:onpresent:ondismiss:menuitems:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/viewtuple/coordinatespace(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/viewtuple/cursorshape(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/viewtuple/debugoverlay(_:)/</loc></url>
@@ -6042,7 +6046,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/virtualjoystick/body/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/virtualjoystick/border(_:linewidth:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/virtualjoystick/buttonstyle(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/virtualjoystick/contextmenu(opensonprimaryaction:keyboardselection:onpresent:ondismiss:menuitems:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/virtualjoystick/contextmenu(opensonprimaryaction:keyboardselection:workbenchstyle:onpresent:ondismiss:menuitems:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/virtualjoystick/coordinatespace(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/virtualjoystick/cursorshape(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/virtualjoystick/debugoverlay(_:)/</loc></url>
@@ -6194,7 +6198,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/vstack/body-swift.typealias/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/vstack/border(_:linewidth:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/vstack/buttonstyle(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/vstack/contextmenu(opensonprimaryaction:keyboardselection:onpresent:ondismiss:menuitems:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/vstack/contextmenu(opensonprimaryaction:keyboardselection:workbenchstyle:onpresent:ondismiss:menuitems:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/vstack/coordinatespace(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/vstack/cursorshape(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/vstack/debugoverlay(_:)/</loc></url>
@@ -6348,7 +6352,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/windowcaptioncontrols/body/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/windowcaptioncontrols/border(_:linewidth:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/windowcaptioncontrols/buttonstyle(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/windowcaptioncontrols/contextmenu(opensonprimaryaction:keyboardselection:onpresent:ondismiss:menuitems:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/windowcaptioncontrols/contextmenu(opensonprimaryaction:keyboardselection:workbenchstyle:onpresent:ondismiss:menuitems:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/windowcaptioncontrols/coordinatespace(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/windowcaptioncontrols/cursorshape(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/windowcaptioncontrols/debugoverlay(_:)/</loc></url>
@@ -6506,7 +6510,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/zstack/body-swift.typealias/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/zstack/border(_:linewidth:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/zstack/buttonstyle(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/zstack/contextmenu(opensonprimaryaction:keyboardselection:onpresent:ondismiss:menuitems:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/zstack/contextmenu(opensonprimaryaction:keyboardselection:workbenchstyle:onpresent:ondismiss:menuitems:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/zstack/coordinatespace(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/zstack/cursorshape(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/zstack/debugoverlay(_:)/</loc></url>

@@ -3418,7 +3418,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/adaptivesceneview/body/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/adaptivesceneview/border(_:linewidth:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/adaptivesceneview/buttonstyle(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaengine/adaptivesceneview/contextmenu(opensonprimaryaction:keyboardselection:onpresent:ondismiss:menuitems:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/adaptivesceneview/contextmenu(opensonprimaryaction:keyboardselection:workbenchstyle:onpresent:ondismiss:menuitems:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/adaptivesceneview/coordinatespace(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/adaptivesceneview/cursorshape(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/adaptivesceneview/debugoverlay(_:)/</loc></url>
@@ -3804,7 +3804,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/sceneview/body/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/sceneview/border(_:linewidth:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/sceneview/buttonstyle(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaengine/sceneview/contextmenu(opensonprimaryaction:keyboardselection:onpresent:ondismiss:menuitems:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/sceneview/contextmenu(opensonprimaryaction:keyboardselection:workbenchstyle:onpresent:ondismiss:menuitems:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/sceneview/coordinatespace(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/sceneview/cursorshape(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/sceneview/debugoverlay(_:)/</loc></url>
@@ -3963,6 +3963,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/spmdebug/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/studioa2ui/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/studioachievements/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/studioada3d/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/studioadascriptgameplayrecipes/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/studioadascriptlint/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/studioagent3dworkflow/</loc></url>
@@ -9999,5 +10000,4 @@
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/shaderbuffer/members/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/shaderbuffer/name/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/shaderbuffer/resourceaccess/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/shaderbuffer/shaderstage/</loc></url>
 </urlset>

@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/shaderbuffer/shaderstage/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/shaderbuffer/size/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/shaderbuffermember/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/shaderbuffermember/init(from:)/</loc></url>
@@ -10000,4 +9999,5 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/navigationbartrailingitems(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/navigationsplitviewcolumnwidth(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/navigationsplitviewcolumnwidth(min:ideal:max:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/navigationsplitviewseparators(_:)/</loc></url>
 </urlset>

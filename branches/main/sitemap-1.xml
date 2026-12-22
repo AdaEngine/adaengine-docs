@@ -3963,7 +3963,6 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/spmdebug/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/studioa2ui/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/studioachievements/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaengine/studioada3d/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/studioadascriptgameplayrecipes/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/studioadascriptlint/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/studioagent3dworkflow/</loc></url>
@@ -10000,4 +9999,5 @@
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/shaderbuffer/members/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/shaderbuffer/name/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/shaderbuffer/resourceaccess/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/shaderbuffer/shaderstage/</loc></url>
 </urlset>

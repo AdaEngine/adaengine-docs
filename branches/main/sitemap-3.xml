@@ -1,5 +1,69 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/body-swift.property/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/body-swift.typealias/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/border(_:linewidth:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/buttonstyle(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/contextmenu(opensonprimaryaction:keyboardselection:workbenchstyle:onpresent:ondismiss:menuitems:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/coordinatespace(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/cursorshape(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/debugoverlay(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/disableanimation()/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/disabled(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/drawinggroup()/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/drawinggroup(cachescontents:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/endpoint/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/environment(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/environment(_:_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/fixedsize()/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/fixedsize(horizontal:vertical:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/font(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/fontsize(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/foregroundcolor(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/frame(minwidth:idealwidth:maxwidth:minheight:idealheight:maxheight:alignment:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/frame(width:height:alignment:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/fullscreencover(ispresented:transition:content:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/fullscreencover(item:transition:content:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/gesture(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/glasseffect(_:in:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/gradient/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/hotreload(id:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/hotreloading(fileid:function:line:column:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/id(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/ignoressafearea(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/init(colors:startpoint:endpoint:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/init(gradient:startpoint:endpoint:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/init(stops:startpoint:endpoint:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/keyboardshortcut(_:modifiers:action:)-2t2yy/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/keyboardshortcut(_:modifiers:action:)-8bzh3/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/keyboardshortcuts(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/keyframeanimator(_:speed:isplaying:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/keyframeanimator(initialclipname:speed:isplaying:_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/labelshidden()/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/layoutpriority(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/linebreakmode(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/linelimit(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/mask(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/menubar(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/menubar(_:foregroundcolor:backgroundcolor:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/modifier(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/multilinetextaligment(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/multilinetextalignment(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/nativerenderingmode(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/navigate(for:destination:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/navigationbar(leadingitems:trailingitems:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/navigationbarbackbuttonhidden(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/navigationbarcolor(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/navigationbarcontentextendsintosidecontrols(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/navigationbarcontentextendsundernavigationbar(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/navigationbarcontrolsplacement(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/navigationbarhidden(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/navigationbarleadingitems(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/navigationbartitledisplaymode(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/navigationbartrailingitems(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/navigationsplitviewcolumnwidth(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/navigationsplitviewcolumnwidth(min:ideal:max:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/navigationsplitviewseparators(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/navigationsplitviewseparators(_:color:allowsdragging:hitoutset:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/navigationsplitviewstyle(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/navigationtitle(_:)-6r9p6/</loc></url>
@@ -2019,6 +2083,11 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/spacer/transformtheme(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/spacer/view-implementations/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/spacer/zindex(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/spatialuitargets/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/spatialuitargets/getfromworld(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/spatialuitargets/registerresource()/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/spatialuitargets/resource-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/spatialuitargets/resourceidentifier/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/stacklayoutcache/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/state()/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/state(initialvalue:)/</loc></url>
@@ -4506,6 +4575,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/uicomponent/behaviour-swift.enum/init(rawvalue:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/uicomponent/behaviour-swift.enum/overlay/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/uicomponent/behaviour-swift.enum/rawrepresentable-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/uicomponent/behaviour-swift.enum/worldspace/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/uicomponent/behaviour-swift.property/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/uicomponent/component-implementations/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/uicomponent/componentdescriptor/</loc></url>
@@ -4519,6 +4589,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/uicomponent/init(ui:context:behaviour:windowref:resourceroot:catalog:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/uicomponent/init(view:behaviour:windowref:)-3q7tx/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/uicomponent/init(view:behaviour:windowref:)-9xcav/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/uicomponent/placement/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/uicomponent/reflectablecomponent-implementations/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/uicomponent/registercomponent()/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/uicomponent/requiredcomponents-9voys/</loc></url>
@@ -5073,7 +5144,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/uirenderpipelines/resource-implementations/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/uirenderpipelines/resourceidentifier/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/uirenderpipelines/textpipeline/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/uirenderpreparing(_:_:_:_:_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/uirenderpreparing(_:_:_:_:_:_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/uirenderpreparingsystem/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/uirenderpreparingsystem/dependencies-7mzfe/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/uirenderpreparingsystem/dependencies/</loc></url>
@@ -6489,6 +6560,29 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/windowplugin/setup(in:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/withanimation(_:_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/withtransaction(_:_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/worldspaceui/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/worldspaceui/!=(_:_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/worldspaceui/billboard-swift.enum/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/worldspaceui/billboard-swift.enum/!=(_:_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/worldspaceui/billboard-swift.enum/camera/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/worldspaceui/billboard-swift.enum/encode(to:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/worldspaceui/billboard-swift.enum/equatable-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/worldspaceui/billboard-swift.enum/hash(into:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/worldspaceui/billboard-swift.enum/hashvalue/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/worldspaceui/billboard-swift.enum/init(from:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/worldspaceui/billboard-swift.enum/init(rawvalue:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/worldspaceui/billboard-swift.enum/none/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/worldspaceui/billboard-swift.enum/rawrepresentable-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/worldspaceui/billboard-swift.property/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/worldspaceui/depthtest/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/worldspaceui/equatable-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/worldspaceui/height/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/worldspaceui/init()/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/worldspaceui/init(from:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/worldspaceui/interactive/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/worldspaceui/isvalid/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/worldspaceui/pointspermeter/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/worldspaceui/width/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/zstack/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/zstack/accentcolor(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/zstack/accessibilityidentifier(_:)/</loc></url>

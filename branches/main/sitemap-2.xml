@@ -1,5 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderreflectiondata/samplers/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderreflectiondata/shaderbuffers/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/descriptorset/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/descriptorset/constantbuffers/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/descriptorset/init(from:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/descriptorset/sampledimages/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/descriptorset/samplers/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/descriptorset/uniformsbuffers/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/imagesampler/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/imagesampler/arraysize/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/imagesampler/binding/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/imagesampler/descriptorset/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/imagesampler/init(from:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/imagesampler/name/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/imagesampler/resourceaccess/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/imagesampler/shaderstage/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/imagesampler/texturetype/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/resourceaccess/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/resourceaccess/!=(_:_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/resourceaccess/equatable-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/resourceaccess/init(from:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/resourceaccess/read/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/resourceaccess/readwrite/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/resourceaccess/write/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/sampler/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/sampler/binding/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/sampler/init(from:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/sampler/name/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/sampler/shaderstage/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/shaderbuffer/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/shaderbuffer/binding/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/shaderbuffer/init(from:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/shaderbuffer/members/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/shaderbuffer/name/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/shaderbuffer/resourceaccess/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/shaderbuffer/shaderstage/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/shaderbuffer/size/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/shaderbuffermember/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/shaderbuffermember/init(from:)/</loc></url>
@@ -3833,6 +3870,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptuiexport/signature/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptuiexport/source/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptuisource/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptuisource/bindings(in:identifier:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptuisource/identifier(in:requested:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptuisource/sources(at:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptview()/</loc></url>
@@ -6581,6 +6619,32 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/appkitviewrepresentablecontext/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/appkitviewrepresentablecontext/coordinator/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/appkitviewrepresentablecontext/environment/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/attachment/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/attachment/allowshittesting(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/attachment/axis/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/attachment/axis/!=(_:_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/attachment/axis/equatable-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/attachment/axis/x/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/attachment/axis/y/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/attachment/axis/z/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/attachment/billboard(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/attachment/depthtest(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/attachment/frame(width:height:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/attachment/id/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/attachment/init(id:content:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/attachment/offset(z:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/attachment/parent(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/attachment/pointspermeter(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/attachment/position(x:y:z:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/attachment/rotation3deffect(_:axis:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/attachmentbuilder/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/attachmentbuilder/buildarray(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/attachmentbuilder/buildblock(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/attachmentbuilder/buildeither(first:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/attachmentbuilder/buildeither(second:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/attachmentbuilder/buildexpression(_:)-707zd/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/attachmentbuilder/buildexpression(_:)-73o0m/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/attachmentbuilder/buildoptional(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/automaticnavigationsplitviewstyle/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/automaticnavigationsplitviewstyle/automatic/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/automaticnavigationsplitviewstyle/init()/</loc></url>
@@ -9936,68 +10000,4 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/background(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/background(anchor:_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/background(anchor:content:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/body-swift.property/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/body-swift.typealias/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/border(_:linewidth:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/buttonstyle(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/contextmenu(opensonprimaryaction:keyboardselection:workbenchstyle:onpresent:ondismiss:menuitems:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/coordinatespace(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/cursorshape(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/debugoverlay(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/disableanimation()/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/disabled(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/drawinggroup()/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/drawinggroup(cachescontents:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/endpoint/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/environment(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/environment(_:_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/fixedsize()/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/fixedsize(horizontal:vertical:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/font(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/fontsize(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/foregroundcolor(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/frame(minwidth:idealwidth:maxwidth:minheight:idealheight:maxheight:alignment:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/frame(width:height:alignment:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/fullscreencover(ispresented:transition:content:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/fullscreencover(item:transition:content:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/gesture(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/glasseffect(_:in:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/gradient/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/hotreload(id:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/hotreloading(fileid:function:line:column:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/id(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/ignoressafearea(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/init(colors:startpoint:endpoint:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/init(gradient:startpoint:endpoint:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/init(stops:startpoint:endpoint:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/keyboardshortcut(_:modifiers:action:)-2t2yy/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/keyboardshortcut(_:modifiers:action:)-8bzh3/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/keyboardshortcuts(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/keyframeanimator(_:speed:isplaying:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/keyframeanimator(initialclipname:speed:isplaying:_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/labelshidden()/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/layoutpriority(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/linebreakmode(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/linelimit(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/mask(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/menubar(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/menubar(_:foregroundcolor:backgroundcolor:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/modifier(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/multilinetextaligment(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/multilinetextalignment(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/nativerenderingmode(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/navigate(for:destination:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/navigationbar(leadingitems:trailingitems:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/navigationbarbackbuttonhidden(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/navigationbarcolor(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/navigationbarcontentextendsintosidecontrols(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/navigationbarcontentextendsundernavigationbar(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/navigationbarcontrolsplacement(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/navigationbarhidden(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/navigationbarleadingitems(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/navigationbartitledisplaymode(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/navigationbartrailingitems(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/navigationsplitviewcolumnwidth(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/navigationsplitviewcolumnwidth(min:ideal:max:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/navigationsplitviewseparators(_:)/</loc></url>
 </urlset>

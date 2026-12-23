@@ -3687,6 +3687,18 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/hardwarepathtracing/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/howtobuildengine/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/imagedecoders/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/immersivescene/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/immersivescene/space/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/immersivespace/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/immersivespace/id/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/immersivespace/immersionstyle(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/immersivespace/init(id:content:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/immersivespace/space/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/immersivespace/style/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/immersivespace/style/!=(_:_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/immersivespace/style/equatable-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/immersivespace/style/full/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/immersivespace/style/mixed/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/maketutorials/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/meshletpreparation/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/metalfxupscaling/</loc></url>
@@ -3785,6 +3797,21 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/presentwindowviewmodifier/viewmodifier-implementations/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/proceduralnoise/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/release110guides/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/scenepanelpicking/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/scenepanelpicking/getfromworld(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/scenepanelpicking/owner(at:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/scenepanelpicking/registerresource()/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/scenepanelpicking/resource-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/scenepanelpicking/resourceidentifier/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/scenepanelplugin/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/scenepanelplugin/destroy(for:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/scenepanelplugin/finish(for:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/scenepanelplugin/init(interactive:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/scenepanelplugin/interactive/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/scenepanelplugin/isloaded(in:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/scenepanelplugin/plugin-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/scenepanelplugin/pluginidentifier/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/scenepanelplugin/setup(in:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/sceneview/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/sceneview/accentcolor(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/sceneview/accessibilityidentifier(_:)/</loc></url>
@@ -3960,6 +3987,13 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/sceneviewframesource/withworldaccess(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/sceneviewframesource/withworldexecutioncontext(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/sceneviewframesource/world/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/spatialview/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/spatialview/init(_:update:attachments:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/spatialview/ondisappear(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/spatialview/onframe(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/spatialview/onspatialdrag(target:perform:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/spatialviewcontent/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/spatialviewcontent/world/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/spmdebug/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/studioa2ui/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/studioachievements/</loc></url>
@@ -4040,6 +4074,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/windowgroup/windowtitlebar(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/windowgroup/windowtrafficlightoffset(x:y:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/windowgroup/windowtransparentbackground(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/windowingandinput/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adainput/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adainput/applegamecontrollermanager/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adainput/applegamecontrollermanager/init()/</loc></url>
@@ -4174,6 +4209,8 @@
   <url><loc>https://docs.adaengine.org/branches/main/adainput/input/getmousedelta()/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adainput/input/getmousemode()/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adainput/input/getmouseposition()/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adainput/input/getscrolldelta()/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adainput/input/getscrolldelta(precise:shifted:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adainput/input/gettextinputevents()/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adainput/input/gettouches()/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adainput/input/isactionjustpressed(_:)/</loc></url>
@@ -9963,41 +10000,4 @@
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderreflectiondata/isempty/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderreflectiondata/merge(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderreflectiondata/resources/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderreflectiondata/samplers/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderreflectiondata/shaderbuffers/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/descriptorset/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/descriptorset/constantbuffers/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/descriptorset/init(from:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/descriptorset/sampledimages/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/descriptorset/samplers/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/descriptorset/uniformsbuffers/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/imagesampler/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/imagesampler/arraysize/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/imagesampler/binding/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/imagesampler/descriptorset/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/imagesampler/init(from:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/imagesampler/name/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/imagesampler/resourceaccess/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/imagesampler/shaderstage/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/imagesampler/texturetype/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/resourceaccess/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/resourceaccess/!=(_:_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/resourceaccess/equatable-implementations/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/resourceaccess/init(from:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/resourceaccess/read/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/resourceaccess/readwrite/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/resourceaccess/write/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/sampler/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/sampler/binding/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/sampler/init(from:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/sampler/name/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/sampler/shaderstage/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/shaderbuffer/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/shaderbuffer/binding/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/shaderbuffer/init(from:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/shaderbuffer/members/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/shaderbuffer/name/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/shaderbuffer/resourceaccess/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderresource/shaderbuffer/shaderstage/</loc></url>
 </urlset>

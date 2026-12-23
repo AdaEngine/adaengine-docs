@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/background(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/background(anchor:_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/background(anchor:content:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/body-swift.property/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/body-swift.typealias/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/border(_:linewidth:)/</loc></url>

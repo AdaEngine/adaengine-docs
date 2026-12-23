@@ -3715,11 +3715,13 @@
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptobjectbinding/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptobjectbinding/!=(_:_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptobjectbinding/equatable-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptobjectbinding/init(from:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptobjectbinding/init(kind:propertyname:typename:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptobjectbinding/kind-swift.enum/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptobjectbinding/kind-swift.enum/!=(_:_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptobjectbinding/kind-swift.enum/component(required:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptobjectbinding/kind-swift.enum/equatable-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptobjectbinding/kind-swift.enum/init(from:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptobjectbinding/kind-swift.enum/resource(optional:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptobjectbinding/kind-swift.property/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptobjectbinding/propertyname/</loc></url>
@@ -3741,6 +3743,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptobjectschema/equatable-implementations/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptobjectschema/fields/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptobjectschema/identifier/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptobjectschema/init(from:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptobjectschema/init(identifier:classname:version:aliases:bindings:fields:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptobjectschema/version/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptplugin/</loc></url>
@@ -9997,7 +10000,4 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/animation(_:value:)-77zww/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/animation(_:value:)-8ug7h/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/aspectratio(_:contentmode:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/background(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/background(anchor:_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/background(anchor:content:)/</loc></url>
 </urlset>

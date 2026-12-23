@@ -4315,7 +4315,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adainput/inputplugin/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adainput/inputplugin/destroy(for:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adainput/inputplugin/finish(for:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adainput/inputplugin/init(actions:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adainput/inputplugin/init(actions:mapstouchtomouse:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adainput/inputplugin/isloaded(in:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adainput/inputplugin/plugin-implementations/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adainput/inputplugin/pluginidentifier/</loc></url>

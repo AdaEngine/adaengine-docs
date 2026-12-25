@@ -521,6 +521,11 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaassets/audioreport/samplerate/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaassets/audioreport/spectralcentroid/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaassets/audioreport/trailingsilence/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaassets/detailresidency/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaassets/detailresidency/consume()/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaassets/detailresidency/init(limit:concurrency:make:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaassets/detailresidency/pendingcount/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaassets/detailresidency/update(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaassets/gifanimationframe/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaassets/gifanimationframe/!=(_:_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaassets/gifanimationframe/delaymilliseconds/</loc></url>
@@ -3797,6 +3802,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/presentwindowviewmodifier/viewmodifier-implementations/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/proceduralnoise/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/release110guides/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/sceneauthoring3d/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/scenepanelpicking/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/scenepanelpicking/getfromworld(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/scenepanelpicking/owner(at:)/</loc></url>
@@ -3987,6 +3993,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/sceneviewframesource/withworldaccess(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/sceneviewframesource/withworldexecutioncontext(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/sceneviewframesource/world/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/sceneviewquality/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/spatialview/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/spatialview/init(_:update:attachments:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/spatialview/ondisappear(_:)/</loc></url>
@@ -8812,6 +8819,10 @@
   <url><loc>https://docs.adaengine.org/branches/main/adarender/primarywindowid/resource-implementations/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/primarywindowid/resourceidentifier/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/primarywindowid/windowid/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/progressivetexture/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/progressivetexture/init(source:settings:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/progressivetexture/initial()/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/progressivetexture/refined()/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/projection/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/projection/cameraprojection-implementations/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/projection/cameraprojection/</loc></url>
@@ -9989,15 +10000,4 @@
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shadermodule/loadrequiredbundled(at:from:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shadermodule/loadrequiredbundled(at:from:defines:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shadermodule/maximumencodedbytes/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadermodule/requiredshader(for:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadermodule/setmacro(_:value:for:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadermodule/stages/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadermodule/supportsbundledwesl/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderreflectiondata/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderreflectiondata/descriptorsets/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderreflectiondata/init()/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderreflectiondata/init(from:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderreflectiondata/isempty/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderreflectiondata/merge(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderreflectiondata/resources/</loc></url>
 </urlset>

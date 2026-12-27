@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadermodule/loadrequiredbundled(at:from:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadermodule/loadrequiredbundled(at:from:defines:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadermodule/maximumencodedbytes/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shadermodule/requiredshader(for:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shadermodule/setmacro(_:value:for:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shadermodule/stages/</loc></url>
@@ -9997,7 +10000,4 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/keyframeanimator(_:speed:isplaying:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/keyframeanimator(initialclipname:speed:isplaying:_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/labelshidden()/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/layoutpriority(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/linebreakmode(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/linelimit(_:)/</loc></url>
 </urlset>

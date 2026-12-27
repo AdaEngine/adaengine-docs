@@ -3688,6 +3688,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/fpscounter/tick()/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/fullbodyik/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/gamediagnosticsoverlay/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/gamepadcompatibility/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/godotcanvasshaders/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/hardwarepathtracing/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/howtobuildengine/</loc></url>
@@ -3794,6 +3795,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/offscreensceneruntime/start(timeout:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/offscreensceneruntime/stop()/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/offscreensceneruntime/stopandwait()/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/openxrvr/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/pipelinedrendering/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/playerpreview/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/presentwindowviewmodifier/</loc></url>
@@ -4057,6 +4059,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/timeinterval/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/visionosimmersive/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/visionoswindowed/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/webxrroom/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/weslshaders/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/windowgroup/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/windowgroup/addplugins(_:)/</loc></url>
@@ -9997,7 +10000,4 @@
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shadermodule/init(from:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shadermodule/loadbundled(at:from:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shadermodule/loadrequiredbuiltin(at:from:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadermodule/loadrequiredbundled(at:from:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadermodule/loadrequiredbundled(at:from:defines:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadermodule/maximumencodedbytes/</loc></url>
 </urlset>

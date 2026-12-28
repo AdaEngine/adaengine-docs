@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadermodule/loadbundled(at:from:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadermodule/loadrequiredbuiltin(at:from:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shadermodule/loadrequiredbundled(at:from:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shadermodule/loadrequiredbundled(at:from:defines:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shadermodule/maximumencodedbytes/</loc></url>
@@ -9998,6 +10000,4 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/keyboardshortcut(_:modifiers:action:)-2l161/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/keyboardshortcuts(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/keyframeanimator(_:speed:isplaying:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/keyframeanimator(initialclipname:speed:isplaying:_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/labelshidden()/</loc></url>
 </urlset>

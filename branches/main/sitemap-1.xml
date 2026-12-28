@@ -4032,6 +4032,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/studiointeractionflows/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/studiomobileagentharness/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/studiomobileagenttools/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/studiomobileworkspace/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/studiomoviemaker/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/studionotifications/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/studionumberinput/</loc></url>
@@ -4059,6 +4060,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/timeinterval/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/visionosimmersive/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/visionoswindowed/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/wasmframeperformance/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/webxrroom/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/weslshaders/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/windowgroup/</loc></url>
@@ -9998,6 +10000,4 @@
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shadermodule/extensions()/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shadermodule/getshader(for:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shadermodule/init(from:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadermodule/loadbundled(at:from:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadermodule/loadrequiredbuiltin(at:from:)/</loc></url>
 </urlset>

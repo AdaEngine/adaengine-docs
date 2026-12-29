@@ -1,5 +1,168 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/keyframenodeanimatorbuilder/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/keyframenodeanimatorbuilder/buildblock(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/keyframenodeanimatorbuilder/buildexpression(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layout/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layout/cache/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layout/callasfunction(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layout/layoutproperties-52osk/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layout/layoutproperties/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layout/makecache(subviews:)-7l2q4/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layout/makecache(subviews:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layout/placesubviews(in:proposal:subviews:cache:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layout/sizethatfits(_:subviews:cache:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layout/subviews/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layout/updatecache(_:subviews:)-1zye5/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layout/updatecache(_:subviews:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutdirection/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutdirection/!=(_:_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutdirection/equatable-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutdirection/lefttoright/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutdirection/righttoleft/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutproperties/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutproperties/!=(_:_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutproperties/equatable-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutproperties/init(stackorientation:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubview/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubview/!=(_:_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubview/==(_:_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubview/equatable-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubview/layoutpriority/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubview/place(at:anchor:proposal:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubview/sizethatfits(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/allsatisfy(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/collection-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/compactmap(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/compare(_:_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/concurrent/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/contains(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/contains(where:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/count(where:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/count/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/distance(from:to:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/drop(while:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/dropfirst(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/droplast(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/element/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/elementsequal(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/elementsequal(_:by:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/endindex/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/enumerated()/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/filter(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/first(where:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/first/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/firstindex(of:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/firstindex(where:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/firstrange(of:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/flatmap(_:)-24ysy/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/flatmap(_:)-7uc5v/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/foreach(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/foreach(isolated:_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/formatted(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/formindex(_:offsetby:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/formindex(_:offsetby:limitedby:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/formindex(after:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/index(_:offsetby:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/index(_:offsetby:limitedby:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/index(after:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/index(of:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/indices(of:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/indices(where:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/indices/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/isempty/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/iterator/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/layoutdirection/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/lazy/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/lexicographicallyprecedes(_:by:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/makeiterator()/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/map(_:)-4umh5/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/map(_:)-510l1/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/max(by:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/min(by:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/prefix(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/prefix(through:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/prefix(upto:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/prefix(while:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/publisher/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/randomelement()/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/randomelement(using:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/ranges(of:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/reduce(_:_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/reduce(into:_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/removingsubranges(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/reversed()/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/sequence-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/shuffled()/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/shuffled(using:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/sorted(by:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/sorted(using:)-1v8z0/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/sorted(using:)-78ntd/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/split(maxsplits:omittingemptysubsequences:whereseparator:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/split(separator:maxsplits:omittingemptysubsequences:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/spm_only/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/startindex/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/starts(with:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/starts(with:by:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/subscript(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/suffix(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/suffix(from:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/trimmingprefix(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/trimmingprefix(while:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/underestimatedcount/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/layoutsubviews/withcontiguousstorageifavailable(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/accentcolor(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/accessibilityidentifier(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/accessibilitylabel(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/alert(_:ispresented:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/alert(_:ispresented:actions:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/alert(_:ispresented:actions:message:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/alert(_:ispresented:presenting:actions:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/alert(_:ispresented:presenting:actions:message:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/allowshittesting(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/animation(_:value:)-3rpes/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/animation(_:value:)-9cn3u/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/aspectratio(_:contentmode:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/background(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/background(anchor:_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/background(anchor:content:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/body-swift.property/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/body-swift.typealias/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/border(_:linewidth:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/buttonstyle(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/contextmenu(opensonprimaryaction:keyboardselection:workbenchstyle:onpresent:ondismiss:menuitems:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/coordinatespace(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/cursorshape(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/debugoverlay(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/disableanimation()/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/disabled(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/drawinggroup()/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/drawinggroup(cachescontents:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/environment(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/environment(_:_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/fixedsize()/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/fixedsize(horizontal:vertical:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/font(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/fontsize(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/foregroundcolor(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/frame(minwidth:idealwidth:maxwidth:minheight:idealheight:maxheight:alignment:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/frame(width:height:alignment:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/fullscreencover(ispresented:transition:content:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/fullscreencover(item:transition:content:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/gesture(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/glasseffect(_:in:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/hotreload(id:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/hotreloading(fileid:function:line:column:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/id(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/ignoressafearea(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/init(_:alignment:spacing:estimatedrowheight:rowheight:overscan:reuserowswithstableids:row:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/init(_:id:alignment:spacing:estimatedrowheight:rowheight:overscan:reuserowswithstableids:row:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/keyboardshortcut(_:modifiers:action:)-1851q/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/keyboardshortcut(_:modifiers:action:)-2l161/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/keyboardshortcuts(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/keyframeanimator(_:speed:isplaying:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/keyframeanimator(initialclipname:speed:isplaying:_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/labelshidden()/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/layoutpriority(_:)/</loc></url>
@@ -1958,7 +2121,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/slider/hotreloading(fileid:function:line:column:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/slider/id(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/slider/ignoressafearea(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/slider/init(value:in:step:onpreview:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/slider/init(value:in:step:orientation:tint:onpreview:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/slider/keyboardshortcut(_:modifiers:action:)-5fzcr/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/slider/keyboardshortcut(_:modifiers:action:)-9olxj/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/slider/keyboardshortcuts(_:)/</loc></url>
@@ -2012,6 +2175,11 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/slider/ontapgesture(count:perform:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/slider/ontexteditorpaste(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/slider/opacity(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/slider/orientation/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/slider/orientation/!=(_:_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/slider/orientation/equatable-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/slider/orientation/horizontal/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/slider/orientation/vertical/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/slider/overlay(anchor:content:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/slider/padding(_:)-2rgbi/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/slider/padding(_:)-6dcvt/</loc></url>

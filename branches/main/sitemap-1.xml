@@ -1792,6 +1792,13 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/adaecs/entity/playaudio(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/adaecs/entity/prepareaudio(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/adaecs/entity/stopallaudio()/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiobuslevels/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiobuslevels/!=(_:_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiobuslevels/equatable-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiobuslevels/init(from:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiobuslevels/init(left:right:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiobuslevels/left/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiobuslevels/right/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiocaptureauthorization/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiocaptureauthorization/!=(_:_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiocaptureauthorization/authorized/</loc></url>
@@ -1873,17 +1880,84 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audioevents/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audioevents/playbackcompleted/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audioevents/playbackcompleted/playbackcontroller/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/!=(_:_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/assetpath/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/bus/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/bus/!=(_:_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/bus/equatable-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/bus/id/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/bus/init(from:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/bus/init(id:name:parent:settings:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/bus/name/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/bus/parent/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/bus/settings/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/buses/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/capturesnapshot(id:name:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/equatable-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/init(buses:snapshots:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/init(from:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/masterid/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/relativeassetpath/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/removebus(_:replacingwith:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/replacements/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/resolvedbus(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/routingorder()/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/settings/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/settings/!=(_:_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/settings/equatable-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/settings/gaindecibels/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/settings/init(from:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/settings/init(gaindecibels:ismuted:lowpasscutoffhz:lowpassbypassed:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/settings/islowpassenabled/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/settings/ismuted/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/settings/lowpassbypassed/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/settings/lowpasscutoffhz/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/snapshot/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/snapshot/!=(_:_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/snapshot/equatable-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/snapshot/id/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/snapshot/init(from:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/snapshot/init(id:name:settings:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/snapshot/name/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/snapshot/settings/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/snapshots/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/standard/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/validationerror/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/validationerror/cyclicrouting/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/validationerror/error-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/validationerror/errordescription/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/validationerror/failurereason/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/validationerror/helpanchor/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/validationerror/invalidbus(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/validationerror/invalidsnapshot(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/validationerror/localizeddescription/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/validationerror/localizederror-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/validationerror/recoverysuggestion/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/validationerror/unsupportedconfiguration/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixerconfiguration/version/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixersnapshotstatus/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixersnapshotstatus/!=(_:_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixersnapshotstatus/equatable-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixersnapshotstatus/id/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixersnapshotstatus/init(from:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixersnapshotstatus/init(id:progress:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiomixersnapshotstatus/progress/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audioplaybackcontroller/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audioplaybackcontroller/entity/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audioplaybackcontroller/isplaying/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audioplaybackcontroller/oncompletehandler(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audioplaybackcontroller/pause()/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audioplaybackcontroller/pitchscale/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audioplaybackcontroller/pitchvariation/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audioplaybackcontroller/play()/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audioplaybackcontroller/resource/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audioplaybackcontroller/setbus(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audioplaybackcontroller/setloop(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audioplaybackcontroller/setvolume(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audioplaybackcontroller/spatializationenabled/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audioplaybackcontroller/stop()/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audioplaybackcontroller/unresolvedbus/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audioplaybackcontroller/volume/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audioplaybackscontrollers/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audioplaybackscontrollers/access-5ak5u/</loc></url>
@@ -1939,15 +2013,22 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audioresource/init(from:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audioresource/maximumencodedbytes/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audioserver/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audioserver/applymixersnapshot(_:duration:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audioserver/buslevels(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audioserver/configuremixer(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audioserver/getfromworld(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audioserver/makemicrophonecapture(configuration:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audioserver/mastervolume/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audioserver/mixerconfiguration/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audioserver/mixersnapshotstatus/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audioserver/prepareaudio(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audioserver/preparepreview(from:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audioserver/registerresource()/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audioserver/resource-implementations/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audioserver/resourceidentifier/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audioserver/setbusvolume(_:for:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audioserver/shared/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audioserver/solobus(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audioserver/start()/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audioserver/stop()/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiosource/</loc></url>
@@ -1955,14 +2036,17 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiosource/access-3juo2/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiosource/access-8slfl/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiosource/autoplay/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiosource/bus/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiosource/component-implementations/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiosource/componentdescriptor/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiosource/componentsinfo/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiosource/equatable-implementations/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiosource/identifier/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiosource/init(from:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiosource/init(source:volume:loops:autoplay:play:stop:spatializationenabled:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiosource/init(source:volume:loops:autoplay:play:stop:spatializationenabled:bus:pitchscale:pitchvariation:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiosource/loops/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiosource/pitchscale/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiosource/pitchvariation/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiosource/play/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiosource/reflectablecomponent-implementations/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiosource/registercomponent()/</loc></url>
@@ -1971,7 +2055,10 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiosource/runtimecomponentconstructor/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiosource/runtimeconstructiblecomponent-implementations/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiosource/setautoplay(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiosource/setbus(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiosource/setloops(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiosource/setpitchscale(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiosource/setpitchvariation(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiosource/setplay(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiosource/setsource(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiosource/setspatializationenabled(_:)/</loc></url>
@@ -1993,6 +2080,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiosourcestate/path/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiosourcestate/registercomponent()/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiosourcestate/requiredcomponents/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiosourcestate/unresolvedbus/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiosourcestate/worldquerytarget-implementations/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiosourcesystem/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/audiosourcesystem/dependencies-3t7yi/</loc></url>
@@ -4018,6 +4106,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/studioandroid/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/studioandroidmobile/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/studioanimationauthoring/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/studioaudiomixer/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/studiobuildexport/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/studiocli/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/studiocloudai/</loc></url>
@@ -4034,6 +4123,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/studiomobileagenttools/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/studiomobileworkspace/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/studiomoviemaker/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/studionativeruntimeextensions/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/studionotifications/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/studionumberinput/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/studionumericfields/</loc></url>
@@ -9910,94 +10000,4 @@
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphmaterial/valuerevision/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphmaterial/weslpipeline(base:device:variant:defines:packageroot:templatename:fragmenttemplate:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphmaterialsource/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphmaterialsource/!=(_:_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphmaterialsource/equatable-implementations/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphmaterialsource/graph/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphmaterialsource/init(from:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphmaterialsource/init(path:graph:values:textures:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphmaterialsource/path/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphmaterialsource/textures/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphmaterialsource/values/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphprogram/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphprogram/!=(_:_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphprogram/equatable-implementations/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphprogram/firsttexturebinding/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphprogram/format/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphprogram/inserting(in:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphprogram/location/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphprogram/location/!=(_:_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphprogram/location/equatable-implementations/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphprogram/location/nodeid/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphprogram/location/port/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphprogram/parameter/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphprogram/parameter/!=(_:_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphprogram/parameter/defaultvalue/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphprogram/parameter/displayname/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphprogram/parameter/equatable-implementations/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphprogram/parameter/id/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphprogram/parameter/slot/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphprogram/parameter/type/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphprogram/parameters/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphprogram/rendersettings/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphprogram/resourceset/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphprogram/samplerbinding/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphprogram/samplerset/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphprogram/source/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphprogram/sourceformat/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphprogram/sourceformat/!=(_:_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphprogram/sourceformat/equatable-implementations/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphprogram/sourceformat/hash(into:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphprogram/sourceformat/hashvalue/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphprogram/sourceformat/init(rawvalue:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphprogram/sourceformat/rawrepresentable-implementations/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphprogram/sourceformat/wgsl/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphprogram/sourcemap/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphprogram/supportswgslvalidation/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphprogram/target/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphprogram/texture/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphprogram/texture/!=(_:_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphprogram/texture/binding/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphprogram/texture/displayname/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphprogram/texture/equatable-implementations/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphprogram/texture/parameterid/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphprogram/texture/path/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphprogram/textures/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphprogram/uniformbinding/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphprogram/usestime/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphprogram/validatewgsl()/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphresourcescope/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphresourcescope/$rootpath/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphresourcescope/rootpath/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphruntimelibrary/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphruntimelibrary/install(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphruntimelibrary/preload(at:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphruntimelibrary/registertexture(_:at:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderlanguage/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderlanguage/!=(_:_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderlanguage/encode(to:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderlanguage/equatable-implementations/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderlanguage/glsl/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderlanguage/hash(into:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderlanguage/hashvalue/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderlanguage/hlsl/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderlanguage/init(from:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderlanguage/init(rawvalue:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderlanguage/msl/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderlanguage/rawrepresentable-implementations/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shaderlanguage/wgsl/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadermodule/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadermodule/addshader(_:for:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadermodule/asset-implementations/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadermodule/assetabsolutepath/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadermodule/assetmetainfo/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadermodule/assetname/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadermodule/assetpath/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadermodule/create(from:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadermodule/createbundled(at:from:defines:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadermodule/createwesl(from:packageroot:features:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadermodule/createwesl(source:packageroot:features:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadermodule/encodecontents(with:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadermodule/extensions()/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadermodule/getshader(for:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadermodule/init(from:)/</loc></url>
 </urlset>

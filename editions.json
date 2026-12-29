@@ -15,6 +15,14 @@
       "base": "/branches/release~1.2.0/"
     },
     {
+      "ref": "refs/tags/v1.2.0",
+      "name": "v1.2.0",
+      "sha": "93a6c0f81cee05310ab02166b344e1e5c4c21d11",
+      "kind": "release",
+      "base": "/versions/v1.2.0/",
+      "prerelease": false
+    },
+    {
       "ref": "refs/tags/v1.1.0",
       "name": "v1.1.0",
       "sha": "f3a2b2cee36f2409960963e1f98c7e65bbb62aa0",
@@ -23,6 +31,6 @@
       "prerelease": false
     }
   ],
-  "latest": "/versions/v1.1.0/",
-  "defaultBase": "/versions/v1.1.0/"
+  "latest": "/versions/v1.2.0/",
+  "defaultBase": "/versions/v1.2.0/"
 }

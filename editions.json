@@ -10,7 +10,7 @@
     {
       "ref": "refs/heads/release/1.2.0",
       "name": "release/1.2.0",
-      "sha": "cb15ecc56caa8e87eb8ad5bd34ef80d3304b6524",
+      "sha": "93a6c0f81cee05310ab02166b344e1e5c4c21d11",
       "kind": "branch",
       "base": "/branches/release~1.2.0/"
     },

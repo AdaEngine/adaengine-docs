@@ -2304,6 +2304,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaecs/commands/entities/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaecs/commands/entity(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaecs/commands/finish(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaecs/commands/foreach(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaecs/commands/init()/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaecs/commands/init(entities:commandsqueue:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaecs/commands/init(from:)/</loc></url>
@@ -2554,6 +2555,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaecs/entityquery/access/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaecs/entityquery/callasfunction()/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaecs/entityquery/finish(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaecs/entityquery/foreach(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaecs/entityquery/init(from:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaecs/entityquery/init(where:filter:access:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaecs/entityquery/result/</loc></url>
@@ -2637,6 +2639,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaecs/eventssender/callasfunction(_:)-46y7w/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaecs/eventssender/callasfunction(_:)-7qx4e/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaecs/eventssender/finish(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaecs/eventssender/foreach(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaecs/eventssender/init()/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaecs/eventssender/init(from:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaecs/eventssender/send(_:)-3hgzp/</loc></url>
@@ -2665,6 +2668,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaecs/exclusiveworldaccess/access-swift.property/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaecs/exclusiveworldaccess/access/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaecs/exclusiveworldaccess/finish(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaecs/exclusiveworldaccess/foreach(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaecs/exclusiveworldaccess/init()/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaecs/exclusiveworldaccess/init(from:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaecs/exclusiveworldaccess/systemparameter-implementations/</loc></url>
@@ -2759,6 +2763,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaecs/local/expressiblebystringliteral-implementations/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaecs/local/expressiblebyunicodescalarliteral-implementations/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaecs/local/finish(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaecs/local/foreach(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaecs/local/hash(into:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaecs/local/hashable-implementations/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaecs/local/init(_:)/</loc></url>
@@ -3098,6 +3103,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaecs/res/access/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaecs/res/callasfunction()/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaecs/res/finish(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaecs/res/foreach(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaecs/res/init()/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaecs/res/init(from:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaecs/res/subscript(dynamicmember:)/</loc></url>
@@ -3109,6 +3115,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaecs/resmut/access/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaecs/resmut/callasfunction()/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaecs/resmut/finish(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaecs/resmut/foreach(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaecs/resmut/init()/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaecs/resmut/init(from:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaecs/resmut/projectedvalue/</loc></url>
@@ -3326,6 +3333,8 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaecs/systemparameter/access-4xt2z/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaecs/systemparameter/finish(_:)-8b6yk/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaecs/systemparameter/finish(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaecs/systemparameter/foreach(_:)-1dx2m/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaecs/systemparameter/foreach(_:)-8hv98/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaecs/systemparameter/init(from:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaecs/systemparameter/update(from:)-19bc9/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaecs/systemparameter/update(from:)/</loc></url>
@@ -4445,7 +4454,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adainput/inputplugin/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adainput/inputplugin/destroy(for:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adainput/inputplugin/finish(for:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adainput/inputplugin/init(actions:mapstouchtomouse:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adainput/inputplugin/init(actions:mapstouchtomouse:monitorsgamecontrollers:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adainput/inputplugin/isloaded(in:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adainput/inputplugin/plugin-implementations/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adainput/inputplugin/pluginidentifier/</loc></url>
@@ -5296,6 +5305,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adamultiplayer/remotecommands/access-swift.property/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adamultiplayer/remotecommands/access/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adamultiplayer/remotecommands/finish(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adamultiplayer/remotecommands/foreach(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adamultiplayer/remotecommands/init()/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adamultiplayer/remotecommands/init(from:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adamultiplayer/remotecommands/systemparameter-implementations/</loc></url>
@@ -5308,6 +5318,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adamultiplayer/remoteevents/access-swift.property/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adamultiplayer/remoteevents/access/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adamultiplayer/remoteevents/finish(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adamultiplayer/remoteevents/foreach(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adamultiplayer/remoteevents/init()/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adamultiplayer/remoteevents/init(from:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adamultiplayer/remoteevents/systemparameter-implementations/</loc></url>
@@ -5321,6 +5332,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adamultiplayer/remoterequests/access-swift.property/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adamultiplayer/remoterequests/access/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adamultiplayer/remoterequests/finish(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adamultiplayer/remoterequests/foreach(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adamultiplayer/remoterequests/init()/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adamultiplayer/remoterequests/init(from:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adamultiplayer/remoterequests/systemparameter-implementations/</loc></url>
@@ -7857,6 +7869,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adarender/extract/access/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/extract/callasfunction()/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/extract/finish(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/extract/foreach(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/extract/init()/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/extract/init(from:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/extract/systemparameter-implementations/</loc></url>
@@ -9987,17 +10000,4 @@
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphir/equatable-implementations/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphir/input/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphir/input/!=(_:_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphir/input/conversion-swift.enum/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphir/input/conversion-swift.enum/!=(_:_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphir/input/conversion-swift.enum/equatable-implementations/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphir/input/conversion-swift.enum/identity/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphir/input/conversion-swift.enum/scalarbroadcast/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphir/input/conversion-swift.property/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphir/input/equatable-implementations/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphir/input/source/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphir/input/type/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphir/instruction/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphir/instruction/!=(_:_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphir/instruction/equatable-implementations/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphir/instruction/inputs/</loc></url>
 </urlset>

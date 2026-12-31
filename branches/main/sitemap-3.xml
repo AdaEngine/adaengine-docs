@@ -1,5 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/scaledtofill()/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/scaledtofit()/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/scaleeffect(_:anchor:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/searchable(text:placement:prompt:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/searchbarstyle(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/shadereffect(_:placement:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/shadow(color:radius:x:y:shape:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/sheet(ispresented:content:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/sheet(item:content:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/sliderminimumheight(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/tablabelstyle(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/tabviewposition(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/tabviewstyle(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/task(priority:_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/texteditorautofocus(_:requestid:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/texteditorcolors(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/texteditoreditable(_:)/</loc></url>

@@ -1,5 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphir/input/conversion-swift.enum/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphir/input/conversion-swift.enum/!=(_:_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphir/input/conversion-swift.enum/equatable-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphir/input/conversion-swift.enum/identity/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphir/input/conversion-swift.enum/scalarbroadcast/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphir/input/conversion-swift.property/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphir/input/equatable-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphir/input/source/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphir/input/type/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphir/instruction/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphir/instruction/!=(_:_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphir/instruction/equatable-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphir/instruction/inputs/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphir/instruction/nodeid/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphir/instruction/operation/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphir/instruction/reference/</loc></url>
@@ -2576,6 +2589,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adascene/scriptableobjectaccess/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascene/scriptableobjectaccess/access/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascene/scriptableobjectaccess/finish(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascene/scriptableobjectaccess/foreach(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascene/scriptableobjectaccess/init()/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascene/scriptableobjectaccess/init(from:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascene/scriptableobjectaccess/systemparameter-implementations/</loc></url>
@@ -9986,18 +10000,4 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/rotationeffect(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/safeareapadding(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/safeareapadding(_:_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/scaledtofill()/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/scaledtofit()/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/scaleeffect(_:anchor:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/searchable(text:placement:prompt:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/searchbarstyle(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/shadereffect(_:placement:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/shadow(color:radius:x:y:shape:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/sheet(ispresented:content:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/sheet(item:content:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/sliderminimumheight(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/tablabelstyle(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/tabviewposition(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/tabviewstyle(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/task(priority:_:)/</loc></url>
 </urlset>

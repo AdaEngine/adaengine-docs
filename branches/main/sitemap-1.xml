@@ -2107,6 +2107,32 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/soundstate/playing/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/soundstate/ready/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaaudio/soundstate/stopped/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/speechrecognitionerror/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/speechrecognitionerror/!=(_:_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/speechrecognitionerror/busy/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/speechrecognitionerror/closed/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/speechrecognitionerror/equatable-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/speechrecognitionerror/error-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/speechrecognitionerror/invalidaudio/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/speechrecognitionerror/localizeddescription/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/speechrecognitionerror/unavailable/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/speechrecognitionerror/unsupportedlanguage/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/speechrecognitionprovider/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/speechrecognitionprovider/isavailable/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/speechrecognitionprovider/languages/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/speechrecognitionprovider/start(language:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/speechrecognitionsession/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/speechrecognitionsession/actor-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/speechrecognitionsession/append(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/speechrecognitionsession/assertisolated(_:file:line:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/speechrecognitionsession/assumeisolated(_:file:line:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/speechrecognitionsession/cancel()/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/speechrecognitionsession/finish()/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/speechrecognitionsession/init(append:finish:cancel:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/speechrecognitionsession/preconditionisolated(_:file:line:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/speechrecognitionsession/previews/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/speechrecognitionsession/withserialexecutor(_:)-5e6hg/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaaudio/speechrecognitionsession/withserialexecutor(_:)-66rd2/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaecs/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaecs/!(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaecs/adascriptinit(exposing:)/</loc></url>
@@ -3609,6 +3635,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/adaptivesceneview/shadow(color:radius:x:y:shape:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/adaptivesceneview/sheet(ispresented:content:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/adaptivesceneview/sheet(item:content:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/adaptivesceneview/sliderminimumheight(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/adaptivesceneview/tablabelstyle(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/adaptivesceneview/tabviewposition(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/adaptivesceneview/tabviewstyle(_:)/</loc></url>
@@ -4028,6 +4055,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/sceneview/shadow(color:radius:x:y:shape:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/sceneview/sheet(ispresented:content:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/sceneview/sheet(item:content:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/sceneview/sliderminimumheight(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/sceneview/tablabelstyle(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/sceneview/tabviewposition(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/sceneview/tabviewstyle(_:)/</loc></url>
@@ -9972,32 +10000,4 @@
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphir/instruction/!=(_:_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphir/instruction/equatable-implementations/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphir/instruction/inputs/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphir/instruction/nodeid/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphir/instruction/operation/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphir/instruction/reference/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphir/instruction/type/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphir/instruction/value/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphir/instructions/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphir/output/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphir/target/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphmaterial/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphmaterial/bind(to:device:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphmaterial/compilationdiagnostic/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphmaterial/compilationerror/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphmaterial/descriptor/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphmaterial/encode(to:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphmaterial/haspreparedpipeline/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphmaterial/init(from:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphmaterial/init(source:resourcebasepath:resourcerootpath:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphmaterial/makeinstance()/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphmaterial/program/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphmaterial/reportcompilationerror(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphmaterial/resourceset(device:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphmaterial/settexturepath(_:for:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphmaterial/settime(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphmaterial/setvalue(_:for:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphmaterial/value(for:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphmaterial/valuerevision/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphmaterial/weslpipeline(base:device:variant:defines:packageroot:templatename:fragmenttemplate:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphmaterialsource/</loc></url>
 </urlset>

@@ -1,5 +1,57 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/texteditorautofocus(_:requestid:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/texteditorcolors(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/texteditoreditable(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/textfieldstyle(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/textrendered(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/theme(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/togglestyle(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/transaction(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/transformenvironment(_:transform:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/transformpreference(_:_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/transformtheme(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/view-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/zindex(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstacklayout/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstacklayout/animatable-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstacklayout/animatabledata-swift.property/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstacklayout/animatabledata/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstacklayout/cache/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstacklayout/callasfunction(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstacklayout/init(alignment:spacing:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstacklayout/layout-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstacklayout/layoutproperties-1rn64/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstacklayout/layoutproperties/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstacklayout/makecache(subviews:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstacklayout/placesubviews(in:proposal:subviews:cache:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstacklayout/sizethatfits(_:subviews:cache:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstacklayout/updatecache(_:subviews:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/imagecapinsets/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/imagecapinsets/!=(_:_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/imagecapinsets/bottom/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/imagecapinsets/equatable-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/imagecapinsets/init(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/imagecapinsets/init(top:leading:bottom:trailing:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/imagecapinsets/leading/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/imagecapinsets/top/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/imagecapinsets/trailing/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/imagerendermode/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/imagerendermode/!=(_:_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/imagerendermode/equatable-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/imagerendermode/init(from:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/imagerendermode/original/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/imagerendermode/template/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/keyboardshortcutaction/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/keyboardshortcutaction/init(_:modifiers:action:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/keyboardshortcutaction/init(_:modifiers:exactmodifiers:allowsrepeat:action:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/keyframeanimatornodeproxy/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/keyframeanimatornodeproxy/environment/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/keyframeanimatornodeproxy/frame/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/keyframeanimatornodeproxy/invalidatedisplay()/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/keyframeanimatornodeproxy/invalidatelayout()/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/keyframeanimatornodeproxy/opacity/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/keyframeanimatornodeproxy/transform/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/keyframenodeanimatorbuilder/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/keyframenodeanimatorbuilder/buildblock(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/keyframenodeanimatorbuilder/buildexpression(_:)/</loc></url>
@@ -231,6 +283,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/shadow(color:radius:x:y:shape:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/sheet(ispresented:content:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/sheet(item:content:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/sliderminimumheight(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/tablabelstyle(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/tabviewposition(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/lazyvstack/tabviewstyle(_:)/</loc></url>
@@ -370,6 +423,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/shadow(color:radius:x:y:shape:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/sheet(ispresented:content:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/sheet(item:content:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/sliderminimumheight(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/startpoint/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/tablabelstyle(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/lineargradient/tabviewposition(_:)/</loc></url>
@@ -392,15 +446,18 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/liquidglasstabbarstyle/backgroundcolor/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/liquidglasstabbarstyle/bordercolor/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/liquidglasstabbarstyle/bottompadding/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/liquidglasstabbarstyle/init(backgroundcolor:bordercolor:selectedcolor:unselectedcolor:symbols:symbolfont:labelfont:bottompadding:reservessidespaceforcontent:sidecontrolsclearance:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/liquidglasstabbarstyle/init(backgroundcolor:bordercolor:selectedcolor:unselectedcolor:symbols:symbolfont:labelfont:bottompadding:reservessidespaceforcontent:sidecontrolsclearance:usesglass:showsfloatinglabels:minimumverticaltarget:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/liquidglasstabbarstyle/labelfont/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/liquidglasstabbarstyle/makebody(configuration:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/liquidglasstabbarstyle/minimumverticaltarget/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/liquidglasstabbarstyle/reservessidespaceforcontent/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/liquidglasstabbarstyle/selectedcolor/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/liquidglasstabbarstyle/showsfloatinglabels/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/liquidglasstabbarstyle/sidecontrolsclearance/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/liquidglasstabbarstyle/symbolfont/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/liquidglasstabbarstyle/symbols/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/liquidglasstabbarstyle/unselectedcolor/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/liquidglasstabbarstyle/usesglass/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/localviewcoordinatespace/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/localviewcoordinatespace/coordinatespace/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/localviewcoordinatespace/local/</loc></url>
@@ -573,6 +630,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/modifiedcontent/shadow(color:radius:x:y:shape:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/modifiedcontent/sheet(ispresented:content:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/modifiedcontent/sheet(item:content:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/modifiedcontent/sliderminimumheight(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/modifiedcontent/tablabelstyle(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/modifiedcontent/tabviewposition(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/modifiedcontent/tabviewstyle(_:)/</loc></url>
@@ -738,6 +796,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/navigationlink/shadow(color:radius:x:y:shape:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/navigationlink/sheet(ispresented:content:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/navigationlink/sheet(item:content:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/navigationlink/sliderminimumheight(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/navigationlink/tablabelstyle(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/navigationlink/tabviewposition(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/navigationlink/tabviewstyle(_:)/</loc></url>
@@ -888,6 +947,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/navigationsplitview/shadow(color:radius:x:y:shape:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/navigationsplitview/sheet(ispresented:content:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/navigationsplitview/sheet(item:content:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/navigationsplitview/sliderminimumheight(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/navigationsplitview/tablabelstyle(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/navigationsplitview/tabviewposition(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/navigationsplitview/tabviewstyle(_:)/</loc></url>
@@ -1061,6 +1121,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/navigationstack/shadow(color:radius:x:y:shape:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/navigationstack/sheet(ispresented:content:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/navigationstack/sheet(item:content:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/navigationstack/sliderminimumheight(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/navigationstack/tablabelstyle(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/navigationstack/tabviewposition(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/navigationstack/tabviewstyle(_:)/</loc></url>
@@ -1278,6 +1339,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/rectangle/sheet(ispresented:content:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/rectangle/sheet(item:content:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/rectangle/sizethatfits(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/rectangle/sliderminimumheight(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/rectangle/stroke(_:linewidth:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/rectangle/stroke(_:style:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/rectangle/tablabelstyle(_:)/</loc></url>
@@ -1423,6 +1485,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/roundedrectangle/sheet(ispresented:content:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/roundedrectangle/sheet(item:content:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/roundedrectangle/sizethatfits(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/roundedrectangle/sliderminimumheight(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/roundedrectangle/stroke(_:linewidth:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/roundedrectangle/stroke(_:style:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/roundedrectangle/tablabelstyle(_:)/</loc></url>
@@ -1575,6 +1638,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/scrollview/shadow(color:radius:x:y:shape:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/scrollview/sheet(ispresented:content:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/scrollview/sheet(item:content:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/scrollview/sliderminimumheight(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/scrollview/tablabelstyle(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/scrollview/tabviewposition(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/scrollview/tabviewstyle(_:)/</loc></url>
@@ -1712,6 +1776,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/scrollviewreader/shadow(color:radius:x:y:shape:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/scrollviewreader/sheet(ispresented:content:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/scrollviewreader/sheet(item:content:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/scrollviewreader/sliderminimumheight(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/scrollviewreader/tablabelstyle(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/scrollviewreader/tabviewposition(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/scrollviewreader/tabviewstyle(_:)/</loc></url>
@@ -1848,6 +1913,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/searchbar/shadow(color:radius:x:y:shape:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/searchbar/sheet(ispresented:content:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/searchbar/sheet(item:content:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/searchbar/sliderminimumheight(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/searchbar/tablabelstyle(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/searchbar/tabviewposition(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/searchbar/tabviewstyle(_:)/</loc></url>
@@ -1996,6 +2062,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/searchbarstyleconfiguration/label-swift.struct/shadow(color:radius:x:y:shape:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/searchbarstyleconfiguration/label-swift.struct/sheet(ispresented:content:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/searchbarstyleconfiguration/label-swift.struct/sheet(item:content:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/searchbarstyleconfiguration/label-swift.struct/sliderminimumheight(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/searchbarstyleconfiguration/label-swift.struct/tablabelstyle(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/searchbarstyleconfiguration/label-swift.struct/tabviewposition(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/searchbarstyleconfiguration/label-swift.struct/tabviewstyle(_:)/</loc></url>
@@ -2199,6 +2266,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/slider/shadow(color:radius:x:y:shape:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/slider/sheet(ispresented:content:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/slider/sheet(item:content:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/slider/sliderminimumheight(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/slider/tablabelstyle(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/slider/tabviewposition(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/slider/tabviewstyle(_:)/</loc></url>
@@ -2335,6 +2403,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/spacer/shadow(color:radius:x:y:shape:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/spacer/sheet(ispresented:content:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/spacer/sheet(item:content:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/spacer/sliderminimumheight(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/spacer/tablabelstyle(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/spacer/tabviewposition(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/spacer/tabviewstyle(_:)/</loc></url>
@@ -2489,6 +2558,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/subview/shadow(color:radius:x:y:shape:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/subview/sheet(ispresented:content:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/subview/sheet(item:content:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/subview/sliderminimumheight(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/subview/tablabelstyle(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/subview/tabviewposition(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/subview/tabviewstyle(_:)/</loc></url>
@@ -2710,6 +2780,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/swift/never/sheet(ispresented:content:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/swift/never/sheet(item:content:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/swift/never/simultaneously(with:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/swift/never/sliderminimumheight(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/swift/never/tablabelstyle(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/swift/never/tabviewposition(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/swift/never/tabviewstyle(_:)/</loc></url>
@@ -2845,6 +2916,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/swift/optional/shadow(color:radius:x:y:shape:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/swift/optional/sheet(ispresented:content:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/swift/optional/sheet(item:content:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/swift/optional/sliderminimumheight(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/swift/optional/tablabelstyle(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/swift/optional/tabviewposition(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/swift/optional/tabviewstyle(_:)/</loc></url>
@@ -2980,6 +3052,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/swiftuiviewrepresentable/shadow(color:radius:x:y:shape:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/swiftuiviewrepresentable/sheet(ispresented:content:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/swiftuiviewrepresentable/sheet(item:content:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/swiftuiviewrepresentable/sliderminimumheight(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/swiftuiviewrepresentable/tablabelstyle(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/swiftuiviewrepresentable/tabviewposition(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/swiftuiviewrepresentable/tabviewstyle(_:)/</loc></url>
@@ -2999,8 +3072,9 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/swiftuiviewrepresentable/zindex(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/switchtogglestyle/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/switchtogglestyle/horizontalpadding/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/switchtogglestyle/init(tint:offtint:thumbcolor:labelcolor:statuscolor:rowbackground:rowborder:showsstatetext:ontext:offtext:minimumlabelcontrolspacing:rowcornerradius:rowheight:horizontalpadding:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/switchtogglestyle/init(tint:offtint:thumbcolor:labelcolor:statuscolor:rowbackground:rowborder:showsstatetext:ontext:offtext:minimumlabelcontrolspacing:rowcornerradius:rowheight:horizontalpadding:labelfont:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/switchtogglestyle/labelcolor/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/switchtogglestyle/labelfont/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/switchtogglestyle/makebody(configuration:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/switchtogglestyle/minimumlabelcontrolspacing/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/switchtogglestyle/offtext/</loc></url>
@@ -3148,6 +3222,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tab/shadow(color:radius:x:y:shape:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tab/sheet(ispresented:content:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tab/sheet(item:content:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/tab/sliderminimumheight(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tab/tablabelstyle(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tab/tabviewposition(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tab/tabviewstyle(_:)/</loc></url>
@@ -3284,6 +3359,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tabcontainer/shadow(color:radius:x:y:shape:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tabcontainer/sheet(ispresented:content:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tabcontainer/sheet(item:content:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/tabcontainer/sliderminimumheight(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tabcontainer/tablabelstyle(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tabcontainer/tabviewposition(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tabcontainer/tabviewstyle(_:)/</loc></url>
@@ -3429,6 +3505,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tabsection/shadow(color:radius:x:y:shape:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tabsection/sheet(ispresented:content:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tabsection/sheet(item:content:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/tabsection/sliderminimumheight(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tabsection/tablabelstyle(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tabsection/tabviewposition(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tabsection/tabviewstyle(_:)/</loc></url>
@@ -3564,6 +3641,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tabview/shadow(color:radius:x:y:shape:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tabview/sheet(ispresented:content:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tabview/sheet(item:content:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/tabview/sliderminimumheight(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tabview/tablabelstyle(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tabview/tabviewposition(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tabview/tabviewstyle(_:)/</loc></url>
@@ -3712,6 +3790,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tabviewstyleconfiguration/content-swift.struct/shadow(color:radius:x:y:shape:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tabviewstyleconfiguration/content-swift.struct/sheet(ispresented:content:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tabviewstyleconfiguration/content-swift.struct/sheet(item:content:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/tabviewstyleconfiguration/content-swift.struct/sliderminimumheight(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tabviewstyleconfiguration/content-swift.struct/tablabelstyle(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tabviewstyleconfiguration/content-swift.struct/tabviewposition(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/tabviewstyleconfiguration/content-swift.struct/tabviewstyle(_:)/</loc></url>
@@ -3964,6 +4043,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/text/shadow(color:radius:x:y:shape:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/text/sheet(ispresented:content:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/text/sheet(item:content:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/text/sliderminimumheight(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/text/tablabelstyle(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/text/tabviewposition(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/text/tabviewstyle(_:)/</loc></url>
@@ -4100,6 +4180,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/texteditor/shadow(color:radius:x:y:shape:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/texteditor/sheet(ispresented:content:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/texteditor/sheet(item:content:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/texteditor/sliderminimumheight(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/texteditor/tablabelstyle(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/texteditor/tabviewposition(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/texteditor/tabviewstyle(_:)/</loc></url>
@@ -4355,6 +4436,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/textfield/shadow(color:radius:x:y:shape:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/textfield/sheet(ispresented:content:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/textfield/sheet(item:content:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/textfield/sliderminimumheight(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/textfield/tablabelstyle(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/textfield/tabviewposition(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/textfield/tabviewstyle(_:)/</loc></url>
@@ -4614,6 +4696,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/timelineview/shadow(color:radius:x:y:shape:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/timelineview/sheet(ispresented:content:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/timelineview/sheet(item:content:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/timelineview/sliderminimumheight(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/timelineview/tablabelstyle(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/timelineview/tabviewposition(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/timelineview/tabviewstyle(_:)/</loc></url>
@@ -4754,6 +4837,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/toggle/shadow(color:radius:x:y:shape:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/toggle/sheet(ispresented:content:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/toggle/sheet(item:content:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/toggle/sliderminimumheight(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/toggle/tablabelstyle(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/toggle/tabviewposition(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/toggle/tabviewstyle(_:)/</loc></url>
@@ -5587,6 +5671,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/uisceneview/shadow(color:radius:x:y:shape:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/uisceneview/sheet(ispresented:content:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/uisceneview/sheet(item:content:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/uisceneview/sliderminimumheight(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/uisceneview/tablabelstyle(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/uisceneview/tabviewposition(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/uisceneview/tabviewstyle(_:)/</loc></url>
@@ -6151,6 +6236,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/view/shadow(color:radius:x:y:shape:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/view/sheet(ispresented:content:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/view/sheet(item:content:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/view/sliderminimumheight(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/view/tablabelstyle(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/view/tabviewposition(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/view/tabviewstyle(_:)/</loc></url>
@@ -6348,6 +6434,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/viewtuple/shadow(color:radius:x:y:shape:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/viewtuple/sheet(ispresented:content:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/viewtuple/sheet(item:content:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/viewtuple/sliderminimumheight(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/viewtuple/tablabelstyle(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/viewtuple/tabviewposition(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/viewtuple/tabviewstyle(_:)/</loc></url>
@@ -6483,6 +6570,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/virtualjoystick/shadow(color:radius:x:y:shape:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/virtualjoystick/sheet(ispresented:content:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/virtualjoystick/sheet(item:content:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/virtualjoystick/sliderminimumheight(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/virtualjoystick/tablabelstyle(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/virtualjoystick/tabviewposition(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/virtualjoystick/tabviewstyle(_:)/</loc></url>
@@ -6635,6 +6723,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/vstack/shadow(color:radius:x:y:shape:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/vstack/sheet(ispresented:content:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/vstack/sheet(item:content:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/vstack/sliderminimumheight(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/vstack/tablabelstyle(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/vstack/tabviewposition(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/vstack/tabviewstyle(_:)/</loc></url>
@@ -6789,6 +6878,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/windowcaptioncontrols/shadow(color:radius:x:y:shape:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/windowcaptioncontrols/sheet(ispresented:content:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/windowcaptioncontrols/sheet(item:content:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/windowcaptioncontrols/sliderminimumheight(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/windowcaptioncontrols/tablabelstyle(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/windowcaptioncontrols/tabviewposition(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/windowcaptioncontrols/tabviewstyle(_:)/</loc></url>
@@ -6970,6 +7060,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/zstack/shadow(color:radius:x:y:shape:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/zstack/sheet(ispresented:content:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/zstack/sheet(item:content:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/zstack/sliderminimumheight(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/zstack/tablabelstyle(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/zstack/tabviewposition(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/zstack/tabviewstyle(_:)/</loc></url>

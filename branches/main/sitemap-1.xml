@@ -4173,6 +4173,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/studiosourcecontrol/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/studiospine2d/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/studiospritelayout/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaengine/studiosystemplugins/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/studioterrain/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/studiotexturesettings/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaengine/studiotools/</loc></url>
@@ -9999,5 +10000,4 @@
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphir/!=(_:_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphir/equatable-implementations/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphir/input/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphir/input/!=(_:_:)/</loc></url>
 </urlset>

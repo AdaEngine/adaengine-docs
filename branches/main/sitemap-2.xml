@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphir/input/!=(_:_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphir/input/conversion-swift.enum/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphir/input/conversion-swift.enum/!=(_:_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adarender/shadergraphir/input/conversion-swift.enum/equatable-implementations/</loc></url>
@@ -4104,6 +4105,65 @@
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptspritetag/name/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptspritetag/to/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptswiftprotocols/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemevent/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemevent/code/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemevent/http/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemevent/httpresponse/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemevent/httpresponse/headers/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemevent/httpresponse/init(status:headers:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemevent/httpresponse/status/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemevent/init(ticket:status:payload:code:message:http:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemevent/message/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemevent/payload/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemevent/status-swift.enum/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemevent/status-swift.enum/!=(_:_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemevent/status-swift.enum/cancelled/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemevent/status-swift.enum/completed/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemevent/status-swift.enum/data/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemevent/status-swift.enum/equatable-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemevent/status-swift.enum/failed/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemevent/status-swift.enum/hash(into:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemevent/status-swift.enum/hashvalue/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemevent/status-swift.enum/init(rawvalue:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemevent/status-swift.enum/paused/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemevent/status-swift.enum/progress/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemevent/status-swift.enum/rawrepresentable-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemevent/status-swift.enum/ready/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemevent/status-swift.property/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemevent/ticket/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemjson/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemjson/failure/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemjson/failure/code/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemjson/failure/error-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemjson/failure/localizeddescription/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemjson/failure/offset/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemjson/parse(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemrequest/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemrequest/!=(_:_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemrequest/arguments/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemrequest/equatable-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemrequest/operation/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemrequest/ticket/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemvalue/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemvalue/!=(_:_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemvalue/array(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemvalue/array/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemvalue/bool(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemvalue/bytes(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemvalue/data/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemvalue/encode(to:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemvalue/equatable-implementations/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemvalue/integer(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemvalue/integer/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemvalue/null/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemvalue/number(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemvalue/object(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemvalue/reference(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemvalue/string(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemvalue/string/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemvalue/subscript(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemvalue/ticket(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsystemvalue/ticket/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascripttestcase/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascripttestcase/!=(_:_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascripttestcase/displayname/</loc></url>
@@ -4150,8 +4210,11 @@
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascripttoolruntime/completeanimationjob(_:responsejson:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascripttoolruntime/deactivate()/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascripttoolruntime/deliverextensionevent(_:inputs:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascripttoolruntime/deliverspeechevent(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascripttoolruntime/deliversystemevent(_:inputs:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascripttoolruntime/enableextensionrequests()/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascripttoolruntime/init(sources:schema:grantedpermissions:readonlytool:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascripttoolruntime/inspectsystemtool(sources:schema:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascripttoolruntime/isfailed/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascripttoolruntime/panels/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascripttoolruntime/perform(_:inputs:scene:)/</loc></url>
@@ -4161,6 +4224,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascripttoolruntime/supportedpermissions(apiversion:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascripttoolruntime/takeanimationjobs()/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascripttoolruntime/takeextensionrequests()/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascripttoolruntime/takesystemrequests()/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascripttoolruntime/validateaction(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascripttoolruntime/values/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascripttoolscene/</loc></url>
@@ -9936,68 +10000,4 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/hotreloading(fileid:function:line:column:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/id(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/ignoressafearea(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/init(alignment:spacing:content:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/keyboardshortcut(_:modifiers:action:)-3j659/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/keyboardshortcut(_:modifiers:action:)-9lts3/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/keyboardshortcuts(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/keyframeanimator(_:speed:isplaying:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/keyframeanimator(initialclipname:speed:isplaying:_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/labelshidden()/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/layoutpriority(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/linebreakmode(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/linelimit(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/mask(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/menubar(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/menubar(_:foregroundcolor:backgroundcolor:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/modifier(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/multilinetextaligment(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/multilinetextalignment(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/nativerenderingmode(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/navigate(for:destination:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/navigationbar(leadingitems:trailingitems:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/navigationbarbackbuttonhidden(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/navigationbarcolor(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/navigationbarcontentextendsintosidecontrols(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/navigationbarcontentextendsundernavigationbar(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/navigationbarcontrolsplacement(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/navigationbarhidden(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/navigationbarleadingitems(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/navigationbartitledisplaymode(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/navigationbartrailingitems(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/navigationsplitviewcolumnwidth(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/navigationsplitviewcolumnwidth(min:ideal:max:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/navigationsplitviewseparators(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/navigationsplitviewseparators(_:color:allowsdragging:hitoutset:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/navigationsplitviewstyle(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/navigationtitle(_:)-6n0ed/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/navigationtitle(_:)-79jp5/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/navigationtitlefont(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/navigationtitleposition(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/offset(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/offset(x:y:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/onappear(perform:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/onchange(of:perform:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/ondisappear(perform:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/onevent(_:perform:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/onfocusedkeyevent(onfocuschanged:_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/onhover(perform:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/oninputevent(_:perform:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/onmiddleclick(perform:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/onpointernavigation(scroll:pinch:secondarydrag:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/onpreferencechange(_:perform:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/onprimaryinteraction(perform:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/ontap(count:perform:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/ontapgesture(count:perform:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/ontexteditorpaste(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/opacity(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/overlay(anchor:content:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/padding(_:)-2i314/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/padding(_:)-5kqb/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/padding(_:_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/preference(key:value:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/preferredcolorscheme(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/relativeposition(x:y:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/rotationeffect(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/safeareapadding(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/safeareapadding(_:_:)/</loc></url>
 </urlset>

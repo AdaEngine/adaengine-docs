@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/fullscreencover(ispresented:transition:content:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/fullscreencover(item:transition:content:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/gesture(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/glasseffect(_:in:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/hotreload(id:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/hotreloading(fileid:function:line:column:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/id(_:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/ignoressafearea(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/init(alignment:spacing:content:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/keyboardshortcut(_:modifiers:action:)-3j659/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/keyboardshortcut(_:modifiers:action:)-9lts3/</loc></url>

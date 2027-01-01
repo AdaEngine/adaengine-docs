@@ -3834,13 +3834,19 @@
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptcommandruntime/outcome/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptcommandruntime/outcome/entities/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptcommandruntime/outcome/result/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptcommandruntime/run(_:sources:inputs:scene:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptcommandruntime/run(_:sources:inputs:scene:studioversion:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptcommunitypolicy/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptcommunitypolicy/gameplay/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptcommunitypolicy/init(maximumcheckpoints:maximumcallbackseconds:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptcommunitypolicy/maximumcallbackseconds/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptcommunitypolicy/maximumcheckpoints/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptcommunitypolicy/projecttests/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptcompilercore/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptcompilercore/adascriptbuildcontext/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptcompilercore/adascriptbuildcontext/studio(version:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptcompilercore/adascriptenvironment/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptcompilercore/adascriptenvironment/running(host:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptconditionalcompilation/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptdecals/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptdiagnosticsandperformance/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptecs/</loc></url>
@@ -3898,7 +3904,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptlanguage/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptlibraries/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptmodelgenerator/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptmodelgenerator/generate(source:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptmodelgenerator/generate(source:studioversion:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptnativeextensionsession/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptnativeextensionsession/approveswindowsimage(_:isentry:abi:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptnativeextensionsession/caninspectwindowsimage/</loc></url>
@@ -4033,10 +4039,10 @@
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptobjectcatalog/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptobjectcatalog/descriptors/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptobjectcatalog/diagnostics/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptobjectcatalog/init(schemas:sources:communitypolicy:nativeextensions:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptobjectcatalog/init(schemas:sources:communitypolicy:nativeextensions:context:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptobjectregistration/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptobjectregistration/preparereload(schemas:sources:modulename:replacing:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptobjectregistration/register(schemas:sources:modulename:nativeextensions:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptobjectregistration/preparereload(schemas:sources:modulename:replacing:context:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptobjectregistration/register(schemas:sources:modulename:nativeextensions:context:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptobjectreloadcandidate/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptobjectreloadcandidate/activate(in:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptobjectschema/</loc></url>
@@ -4052,6 +4058,7 @@
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptobjectschema/version/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptplugin/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptplugin/activeasynctaskcount/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptplugin/compilationcontext/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptplugin/componentdescriptors/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptplugin/decodescenecomponent(named:data:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptplugin/destroy(for:)/</loc></url>
@@ -4060,18 +4067,19 @@
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptplugin/init(contentsof:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptplugin/init(source:name:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptplugin/init(sources:name:startupsystemidentifier:communitypolicy:includetests:testtimeout:nativesystemfactories:nativeextensions:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptplugin/init(sources:name:startupsystemidentifier:communitypolicy:includetests:testtimeout:nativesystemfactories:nativeextensions:context:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptplugin/isloaded(in:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptplugin/makeinterface(_:implementation:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptplugin/name/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptplugin/plugin-implementations/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptplugin/pluginidentifier/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptplugin/registerscenecomponents(in:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptplugin/reload(sources:in:startupsystemidentifier:scriptableobjects:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptplugin/reload(sources:in:startupsystemidentifier:scriptableobjects:context:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptplugin/runtests(matching:exactname:onresult:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptplugin/runtestscooperatively(matching:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptplugin/setup(in:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptplugin/tests/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptplugin/validate(sources:name:startupsystemidentifier:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptplugin/validate(sources:name:startupsystemidentifier:context:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptpreviewsnapshot/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptpreviewsnapshot/decodesource(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptpreviewsnapshot/init(source:scriptables:)/</loc></url>
@@ -4080,11 +4088,11 @@
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptpreviewsnapshot/source/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptpreviewsnapshot/values/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsoundgenerator/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsoundgenerator/generate(source:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsoundgenerator/generate(source:studioversion:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptsource/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptspritegenerator/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptspritegenerator/defaultframeduration/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptspritegenerator/generate(source:userpalettes:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptspritegenerator/generate(source:userpalettes:studioversion:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptspritegenerator/maximumframes/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptspritegenerator/maximumlayers/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptspritepalettes/</loc></url>
@@ -4173,8 +4181,8 @@
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascripttestcase/path/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascripttesting/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascripttestproject/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascripttestproject/run(directory:matching:testtimeout:onresult:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascripttestproject/run(sources:name:matching:testtimeout:onresult:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascripttestproject/run(directory:matching:testtimeout:context:onresult:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascripttestproject/run(sources:name:matching:testtimeout:context:onresult:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascripttestproject/sources(in:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascripttestreport/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascripttestreport/json(_:)/</loc></url>
@@ -4213,8 +4221,8 @@
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascripttoolruntime/deliverspeechevent(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascripttoolruntime/deliversystemevent(_:inputs:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascripttoolruntime/enableextensionrequests()/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascripttoolruntime/init(sources:schema:grantedpermissions:readonlytool:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascripttoolruntime/inspectsystemtool(sources:schema:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascripttoolruntime/init(sources:schema:grantedpermissions:readonlytool:studioversion:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascripttoolruntime/inspectsystemtool(sources:schema:studioversion:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascripttoolruntime/isfailed/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascripttoolruntime/panels/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascripttoolruntime/perform(_:inputs:scene:)/</loc></url>
@@ -4404,9 +4412,9 @@
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptviewregistry/makeview(identifier:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptviewregistry/register(views:sources:modulename:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptviewscanner/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptviewscanner/declarations(in:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptviewscanner/declarations(in:context:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptvoxelgenerator/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptvoxelgenerator/generate(source:)/</loc></url>
+  <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptvoxelgenerator/generate(source:studioversion:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptvoxelresult/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptvoxelresult/model/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adascripting/adascriptvoxelresult/palette/</loc></url>
@@ -9992,12 +10000,4 @@
   <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/foregroundcolor(_:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/frame(minwidth:idealwidth:maxwidth:minheight:idealheight:maxheight:alignment:)/</loc></url>
   <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/frame(width:height:alignment:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/fullscreencover(ispresented:transition:content:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/fullscreencover(item:transition:content:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/gesture(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/glasseffect(_:in:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/hotreload(id:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/hotreloading(fileid:function:line:column:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/id(_:)/</loc></url>
-  <url><loc>https://docs.adaengine.org/branches/main/adaui/hstack/ignoressafearea(_:)/</loc></url>
 </urlset>
